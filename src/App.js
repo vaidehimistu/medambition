@@ -12,6 +12,9 @@ import Contact from './pages/Contact';
 import Register from './pages/Register';
 import SubmissionSuccess from "./components/SubmissionSuccess";
 import MbbsRussia from "./pages/MbbsRussia"; // <-- new import
+import MbbsIndia from "./pages/MBBSIndia";
+import PrivacyPolicy from "./pages/PrivacyPolicy";
+
 
 import './App.css';
 
@@ -31,6 +34,8 @@ function App() {
             <Route path="/register" element={<Register />} />
             <Route path="/submission-success" element={<SubmissionSuccess />} />
             <Route path="/mbbs-russia" element={<MbbsRussia />} /> {/* new route */}
+            <Route path="/mbbs-india" element={<MbbsIndia />} /> 
+            <Route path="/privacy-policy" element={<PrivacyPolicy />} />
           </Routes>
         </main>
         <Footer />
