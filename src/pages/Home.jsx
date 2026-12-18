@@ -10,6 +10,7 @@ import {
   Phone,
   Mail,
   GraduationCap,
+  Globe,
 } from "lucide-react";
 
 import "./Home.css";
@@ -193,32 +194,32 @@ function Home() {
             </p>
 
             <div className="hero-benefits">
-              <div className="benefit-item">
+              <div className="benefit-items">
                 <CheckCircle />
                 <span>India & Abroad Options</span>
               </div>
 
-              <div className="benefit-item">
+              <div className="benefit-items">
                 <CheckCircle />
                 <span>University Selection Guidance</span>
               </div>
 
-              <div className="benefit-item">
+              <div className="benefit-items">
                 <CheckCircle />
                 <span>Admission Assistance</span>
               </div>
 
-              <div className="benefit-item">
+              <div className="benefit-items">
                 <CheckCircle />
                 <span>Student & Parent Support</span>
               </div>
 
-              <div className="benefit-item">
+              <div className="benefit-items">
                 <CheckCircle />
                 <span>Documentation Guidance</span>
               </div>
 
-              <div className="benefit-item">
+              <div className="benefit-items">
                 <CheckCircle />
                 <span>Application Process Support</span>
               </div>

@@ -117,7 +117,15 @@
   color: #43d58b;
   stroke-width: 2.8;
 }
-
+.benefit-items {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.5;
+}
 .hero-consultation-btn {
   display: inline-flex;
   align-items: center;

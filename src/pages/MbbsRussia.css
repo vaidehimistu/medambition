@@ -1,188 +1,757 @@
+
+/* =========================================
+   MEDAMBITION - MBBS RUSSIA PAGE
+   Modern Responsive Website Design
+========================================= */
+
 .mbbs-russia-page {
-  
-  color: #333; /* default text dark */
-  font-family: 'Inter', sans-serif;
-  padding: 2rem 6%;
+  width: 100%;
+  overflow: hidden;
+  background: #ffffff;
+  color: #26364b;
+  font-family: "Inter", Arial, Helvetica, sans-serif;
 }
 
-.page-hero {
+.mbbs-russia-page *,
+.mbbs-russia-page *::before,
+.mbbs-russia-page *::after {
+  box-sizing: border-box;
+}
+
+.mbbs-russia-page a {
+  text-decoration: none;
+}
+
+.section-container {
+  width: 92%;
+  max-width: 1250px;
+  margin: 0 auto;
+}
+
+/* =========================================
+   HERO SECTION
+========================================= */
+
+.russia-hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 480px;
+  padding: 75px 6%;
+  overflow: hidden;
+
+  background:
+    radial-gradient(
+      circle at 85% 20%,
+      rgba(42, 135, 220, 0.2),
+      transparent 30%
+    ),
+    linear-gradient(
+      120deg,
+      #082d59 0%,
+      #104d87 55%,
+      #176eaa 100%
+    );
+}
+
+.russia-hero::before {
+  position: absolute;
+  content: "";
+  width: 330px;
+  height: 330px;
+  right: -90px;
+  bottom: -160px;
+  border: 45px solid rgba(255, 255, 255, 0.07);
+  border-radius: 50%;
+}
+
+.russia-hero-content {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 850px;
+  margin: 0 auto;
   text-align: center;
-  margin-bottom: 3rem;
 }
 
-.page-hero h1 {
-  font-size: 2.8rem;
-  background: linear-gradient(90deg, #ffd633, #000);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  margin-bottom: 0.5rem;
-  text-transform: uppercase;
+.russia-eyebrow {
+  display: inline-block;
+  margin-bottom: 18px;
+  padding: 8px 17px;
+
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 30px;
+
+  color: #d7ebff;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.russia-hero h1 {
+  margin: 0 0 20px;
+  color: #ffffff;
+  font-size: clamp(34px, 5vw, 58px);
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.russia-hero h1 span {
+  color: #ffc94d;
+}
+
+.russia-hero-content > p {
+  max-width: 720px;
+  margin: 0 auto 30px;
+  color: #e1edfa;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.russia-hero-buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.russia-btn-primary,
+.russia-btn-outline,
+.russia-btn-white,
+.russia-btn-whatsapp {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  min-height: 49px;
+  padding: 0 23px;
+
+  border-radius: 7px;
+
+  font-size: 14px;
+  font-weight: 700;
+
+  transition: all 0.25s ease;
+}
+
+.russia-btn-primary {
+  background: #ffffff;
+  color: #10528d;
+}
+
+.russia-btn-primary:hover {
+  background: #ffc94d;
+  color: #092c59;
+  transform: translateY(-3px);
+}
+
+.russia-btn-outline {
+  border: 1px solid rgba(255, 255, 255, 0.65);
+  color: #ffffff;
+}
+
+.russia-btn-outline:hover {
+  background: #ffffff;
+  color: #10528d;
+  transform: translateY(-3px);
+}
+
+.russia-hero-points {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-top: 35px;
+}
+
+.russia-hero-points span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.russia-hero-points svg {
+  color: #ffc94d;
+}
+
+/* =========================================
+   SECTION HEADINGS
+========================================= */
+
+.russia-section-heading {
+  max-width: 760px;
+  margin: 0 auto 42px;
+  text-align: center;
+}
+
+.russia-section-heading > span {
+  display: inline-block;
+  margin-bottom: 12px;
+  color: #1769aa;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.russia-section-heading h2 {
+  margin: 0 0 14px;
+  color: #123d72;
+  font-size: clamp(25px, 3vw, 36px);
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.russia-section-heading p {
+  margin: 0;
+  color: #718096;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* =========================================
+   INTRODUCTION & BENEFITS
+========================================= */
+
+.russia-intro {
+  padding-top: 80px;
+  padding-bottom: 75px;
+}
+
+.russia-benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.russia-benefit-card {
+  padding: 30px 25px;
+  border: 1px solid #e7edf5;
+  border-radius: 13px;
+  background: #ffffff;
+
+  box-shadow: 0 5px 22px rgba(16, 55, 95, 0.045);
+
+  transition: all 0.3s ease;
+}
+
+.russia-benefit-card:hover {
+  transform: translateY(-6px);
+  border-color: #b9d9f5;
+  box-shadow: 0 12px 30px rgba(16, 75, 130, 0.1);
+}
+
+.russia-benefit-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 54px;
+  height: 54px;
+  margin-bottom: 20px;
+
+  border-radius: 12px;
+  background: #edf5ff;
+  color: #1769aa;
+}
+
+.russia-benefit-icon svg {
+  width: 27px;
+  height: 27px;
+}
+
+.russia-benefit-card h3 {
+  margin: 0 0 11px;
+  color: #153d70;
+  font-size: 17px;
   font-weight: 700;
 }
 
-.page-hero p {
-  font-size: 1.1rem;
-  color: #555;
-  max-width: 750px;
-  margin: 0 auto 1.5rem auto;
+.russia-benefit-card p {
+  margin: 0;
+  color: #718096;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* =========================================
+   COURSE DETAILS
+========================================= */
+
+.russia-details-section {
+  padding: 80px 0;
+  background: #f5f8fc;
+}
+
+.russia-details-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.russia-detail-card {
+  min-width: 0;
+  padding: 25px 18px;
+  border: 1px solid #e4ebf4;
+  border-radius: 11px;
+  background: #ffffff;
+  text-align: center;
+  transition: all 0.25s ease;
+}
+
+.russia-detail-card:hover {
+  border-color: #1769aa;
+  transform: translateY(-4px);
+}
+
+.russia-detail-card span {
+  display: block;
+  margin-bottom: 10px;
+  color: #7a899c;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.russia-detail-card h3 {
+  margin: 0;
+  color: #123d72;
+  font-size: 18px;
+  font-weight: 800;
+  line-height: 1.5;
+}
+
+.russia-disclaimer {
+  margin: 25px 0 0;
+  color: #77869a;
+  font-size: 12px;
   line-height: 1.7;
 }
 
-.btn.primary {
-  background: #ffd633;
-  color: #111;
-  padding: 10px 20px;
-  border-radius: 25px;
-  font-weight: 600;
-  text-decoration: none;
-  transition: 0.3s;
+/* =========================================
+   UNIVERSITY TABLE
+========================================= */
+
+.russia-universities {
+  padding-top: 80px;
+  padding-bottom: 85px;
 }
 
-.btn.primary:hover {
-  background: #fff;
-  color: #111;
-  transform: translateY(-2px);
-}
-
-/* Sections */
-section {
-  margin-bottom: 3rem;
-}
-
-section h2 {
-  font-size: 2rem;
-  background: linear-gradient(90deg, #f40505, #0056b3, #00bfa6);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  margin-bottom: 1rem;
-  text-align: center;
-}
-
-section p {
-  color: #333; /* dark text for light bg */
-}
-
-section li, section td {
-  color: #333;
-}
-
-/* Tables */
-table {
+.russia-table-wrapper {
   width: 100%;
+  overflow-x: auto;
+  border: 1px solid #e1e9f2;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 8px 28px rgba(16, 55, 95, 0.06);
+  -webkit-overflow-scrolling: touch;
+}
+
+.russia-university-table {
+  width: 100%;
+  min-width: 700px;
   border-collapse: collapse;
-  margin-top: 1rem;
-  position: relative;
-  background-color: #fff;
+  border-spacing: 0;
+  background: #ffffff;
 }
 
-table th, table td {
-  padding: 12px 15px;
+.russia-university-table th {
+  padding: 19px 20px;
+  background: #123d72;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
   text-align: left;
+  white-space: nowrap;
 }
 
-table th {
-  background: #ffd633;
-  color: #111;
-  font-weight: 600;
+.russia-university-table td {
+  padding: 18px 20px;
+  border-bottom: 1px solid #e9eef5;
+  color: #536277;
+  font-size: 14px;
 }
 
-table td {
-  background: #fff;
-  color: #111;
+.russia-university-table tbody tr:nth-child(even) {
+  background: #f7faff;
 }
 
-/* Rainbow moving border */
-table, table th, table td {
-  border: 4px solid;
-  border-image-slice: 1;
-  border-image-source: linear-gradient(90deg, #000, #ff3c3c, #00fff7, #ff3c3c, #000);
-  animation: rainbowBorder 3s linear infinite;
-  border-radius: 8px;
+.russia-university-table tbody tr:hover {
+  background: #edf5ff;
 }
 
-@keyframes rainbowBorder {
-  0% { border-image-source: linear-gradient(90deg, #000, #ff3c3c, #00fff7, #ff3c3c, #000); }
-  50% { border-image-source: linear-gradient(270deg, #ffd633, #ff3c3c, #00fff7, #ff3c3c, #ffd633); }
-  100% { border-image-source: linear-gradient(90deg, #ffd633, #ff3c3c, #00fff7, #ff3c3c, #ffd633); }
+.russia-university-table tbody tr:last-child td {
+  border-bottom: none;
 }
 
-/* Lists */
-ul {
-  list-style: none;
-  padding-left: 0;
+.russia-university-table .russia-university-name {
+  color: #123d72;
+  font-weight: 700;
 }
 
-ul li::before {
-  content: '✅';
-  margin-right: 8px;
-  color: #ffd633;
+.russia-university-table .russia-budget {
+  color: #168353;
+  font-weight: 800;
+  white-space: nowrap;
 }
 
-ol {
-  padding-left: 1.5rem;
+.russia-table-note {
+  margin-top: 18px;
+  color: #77869a;
+  font-size: 12px;
+  line-height: 1.7;
 }
 
-ol li {
-  margin-bottom: 0.5rem;
-  color: #333;
+/* =========================================
+   ADMISSION PROCEDURE
+========================================= */
+
+.russia-admission-section {
+  padding: 80px 0;
+  background: #f5f8fc;
 }
 
-/* Contact */
-.contact p {
-  text-align: center;
-  color: #333;
+.russia-admission-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 17px;
 }
 
-/* Responsive */
-@media (max-width: 768px) {
-  .page-hero h1 {
-    font-size: 2rem;
-  }
-
-  table th, table td {
-    font-size: 0.9rem;
-    padding: 8px 10px;
-  }
-}
-.btn.primary {
+.russia-admission-card {
   position: relative;
-  display: inline-block;
-  padding: 12px 30px;
-  background-color: #ff4d4f; /* Base red */
-  color: #fff;
-  font-weight: 600;
-  border-radius: 25px;
-  text-decoration: none;
-  overflow: hidden;
-  transition: transform 0.3s ease;
+  min-width: 0;
+  padding: 27px 19px;
+  border: 1px solid #e5ecf4;
+  border-radius: 12px;
+  background: #ffffff;
+  transition: all 0.25s ease;
 }
 
-.btn.primary:hover {
-  transform: translateY(-2px);
+.russia-admission-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(16, 55, 95, 0.08);
 }
 
-/* Shine/Flair Effect */
-.btn.primary::after {
-  content: '';
+.russia-step-number {
   position: absolute;
-  top: 0;
-  left: -75%;
-  width: 50%;
-  height: 100%;
-  background: rgba(255, 255, 255, 0.4);
-  transform: skewX(-20deg);
-  transition: 0.3s;
-  animation: shine 2s infinite;
+  top: 17px;
+  right: 17px;
+  color: #e1eaf4;
+  font-size: 29px;
+  font-weight: 800;
 }
 
-@keyframes shine {
-  0% {
-    left: -75%;
+.russia-step-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 48px;
+  height: 48px;
+  margin-bottom: 22px;
+
+  border-radius: 11px;
+  background: #edf5ff;
+  color: #1769aa;
+}
+
+.russia-step-icon svg {
+  width: 23px;
+  height: 23px;
+}
+
+.russia-admission-card h3 {
+  margin: 0 0 12px;
+  color: #123d72;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.russia-admission-card p {
+  margin: 0;
+  color: #718096;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* =========================================
+   CONTACT CTA
+========================================= */
+
+.russia-contact-section {
+  position: relative;
+  padding: 75px 6%;
+  overflow: hidden;
+  background: linear-gradient(120deg, #092c59, #1769aa);
+}
+
+.russia-contact-content {
+  position: relative;
+  z-index: 1;
+  max-width: 850px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.russia-contact-content > span {
+  color: #b9dcff;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.russia-contact-content h2 {
+  margin: 16px 0;
+  color: #ffffff;
+  font-size: clamp(26px, 4vw, 38px);
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.russia-contact-content > p {
+  max-width: 650px;
+  margin: 0 auto 25px;
+  color: #e0edfa;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.russia-contact-buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.russia-btn-white {
+  background: #ffffff;
+  color: #123d72;
+}
+
+.russia-btn-white:hover {
+  background: #ffc94d;
+  transform: translateY(-3px);
+}
+
+.russia-btn-whatsapp {
+  border: 1px solid #ffffff;
+  background: transparent;
+  color: #ffffff;
+}
+
+.russia-btn-whatsapp:hover {
+  background: #159b61;
+  border-color: #159b61;
+  transform: translateY(-3px);
+}
+
+.russia-contact-content .russia-contact-phone {
+  margin: 25px 0 0;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* =========================================
+   RESPONSIVE - TABLET
+========================================= */
+
+@media (max-width: 1024px) {
+
+  .russia-benefits-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-  50% {
-    left: 100%;
+
+  .russia-details-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-  100% {
-    left: -75%;
+
+  .russia-admission-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+}
+
+/* =========================================
+   RESPONSIVE - MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+
+  .section-container {
+    width: 92%;
+  }
+
+  .russia-hero {
+    min-height: auto;
+    padding: 65px 5%;
+  }
+
+  .russia-hero h1 {
+    font-size: 34px;
+  }
+
+  .russia-hero-content > p {
+    font-size: 14px;
+  }
+
+  .russia-hero-points {
+    gap: 14px;
+  }
+
+  .russia-hero-points span {
+    font-size: 12px;
+  }
+
+  .russia-intro,
+  .russia-universities {
+    padding-top: 60px;
+    padding-bottom: 60px;
+  }
+
+  .russia-details-section,
+  .russia-admission-section {
+    padding: 60px 0;
+  }
+
+  .russia-section-heading {
+    margin-bottom: 30px;
+  }
+
+  .russia-section-heading p {
+    font-size: 14px;
+  }
+
+  .russia-benefits-grid {
+    gap: 15px;
+  }
+
+  .russia-benefit-card {
+    padding: 23px 18px;
+  }
+
+  .russia-benefit-card h3 {
+    font-size: 15px;
+  }
+
+  .russia-benefit-card p {
+    font-size: 13px;
+  }
+
+  .russia-admission-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .russia-contact-section {
+    padding: 60px 5%;
+  }
+
+}
+
+/* =========================================
+   RESPONSIVE - SMALL MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+
+  .russia-hero {
+    padding: 52px 5%;
+  }
+
+  .russia-eyebrow {
+    font-size: 10px;
+    letter-spacing: 1.5px;
+  }
+
+  .russia-hero h1 {
+    font-size: 29px;
+  }
+
+  .russia-hero-content > p {
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  .russia-hero-buttons {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .russia-btn-primary,
+  .russia-btn-outline {
+    width: 100%;
+  }
+
+  .russia-hero-points {
+    flex-direction: column;
+    align-items: flex-start;
+    width: fit-content;
+    margin: 28px auto 0;
+  }
+
+  .russia-benefits-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .russia-details-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 11px;
+  }
+
+  .russia-detail-card {
+    padding: 19px 10px;
+  }
+
+  .russia-detail-card span {
+    font-size: 11px;
+  }
+
+  .russia-detail-card h3 {
+    font-size: 14px;
+  }
+
+  .russia-admission-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .russia-admission-card {
+    padding: 23px;
+  }
+
+  .russia-contact-buttons {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .russia-btn-white,
+  .russia-btn-whatsapp {
+    width: 100%;
+  }
+
+  .russia-contact-content h2 {
+    font-size: 26px;
+  }
+
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+.mbbs-russia-page a:focus-visible {
+  outline: 3px solid #ffc94d;
+  outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mbbs-russia-page *,
+  .mbbs-russia-page *::before,
+  .mbbs-russia-page *::after {
+    scroll-behavior: auto !important;
+    animation: none !important;
+    transition: none !important;
   }
 }

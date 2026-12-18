@@ -346,11 +346,11 @@ function Courses() {
             </p>
 
             <ul>
-              <li><FaCheckCircle /> NEET UG admission guidance</li>
-              <li><FaCheckCircle /> All India and state counselling information</li>
-              <li><FaCheckCircle /> Government, private and deemed college options</li>
-              <li><FaCheckCircle /> Cut-off and seat matrix understanding</li>
-              <li><FaCheckCircle /> Choice filling and admission planning</li>
+              <li> NEET UG admission guidance</li>
+              <li> All India and state counselling information</li>
+              <li> Government, private and deemed college options</li>
+              <li> Cut-off and seat matrix understanding</li>
+              <li> Choice filling and admission planning</li>
             </ul>
 
             <Link to="/contact" className="ma-course-btn">
