@@ -1,0 +1,581 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+.mic-page {
+  font-family: 'DM Sans', sans-serif;
+  color: #23344d;
+  overflow: hidden;
+}
+
+.mic-container {
+  width: min(1160px, 91%);
+  margin: 0 auto;
+}
+
+.mic-hero {
+  position: relative;
+  min-height: 610px;
+  display: flex;
+  align-items: center;
+  background:
+    linear-gradient(90deg, rgba(5, 25, 55, .96) 0%,
+    rgba(7, 39, 75, .88) 53%,
+    rgba(7, 39, 75, .30) 100%),
+    url("https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1800&q=85")
+    center/cover no-repeat;
+  padding: 85px 7%;
+}
+
+.mic-hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 790px;
+  color: #fff;
+}
+
+.mic-eyebrow,
+.mic-label {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  color: #10c7b5;
+  margin-bottom: 17px;
+}
+
+.mic-eyebrow {
+  padding: 10px 16px;
+  border: 1px solid rgba(255,255,255,.25);
+  border-radius: 30px;
+  background: rgba(255,255,255,.09);
+}
+
+.mic-hero h1 {
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(36px, 5.2vw, 61px);
+  line-height: 1.13;
+  letter-spacing: -1.8px;
+  font-weight: 800;
+  margin: 15px 0 22px;
+  color: #fff;
+}
+
+.mic-hero h1 span {
+  display: block;
+  color: #36ddce;
+}
+
+.mic-hero-content > p {
+  max-width: 690px;
+  font-size: 17px;
+  line-height: 1.85;
+  color: #e1eaf5;
+}
+
+.mic-hero-buttons,
+.mic-final-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 32px;
+}
+
+.mic-btn {
+  min-height: 53px;
+  padding: 14px 23px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 11px;
+  border-radius: 9px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 800;
+  transition: .25s ease;
+}
+
+.mic-btn-primary {
+  color: #082d4b;
+  background: #43e0ce;
+  box-shadow: 0 8px 24px rgba(0,0,0,.18);
+}
+
+.mic-btn-primary:hover {
+  background: #fff;
+  transform: translateY(-3px);
+}
+
+.mic-btn-whatsapp {
+  color: #fff;
+  border: 1px solid rgba(255,255,255,.55);
+  background: rgba(255,255,255,.10);
+}
+
+.mic-btn-whatsapp:hover {
+  background: #128c65;
+  border-color: #128c65;
+  transform: translateY(-3px);
+}
+
+.mic-trust-points {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+  margin-top: 35px;
+}
+
+.mic-trust-points span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #eaf4fa;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.mic-trust-points svg {
+  color: #42dfce;
+  width: 18px;
+}
+
+/* PROBLEM SECTION */
+
+.mic-problem {
+  padding: 95px 0;
+  background: #f3f8fc;
+}
+
+.mic-problem-grid {
+  display: grid;
+  grid-template-columns: 1.05fr .95fr;
+  gap: 65px;
+  align-items: center;
+}
+
+.mic-problem h2,
+.mic-heading h2,
+.mic-why h2 {
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(29px, 3.4vw, 42px);
+  line-height: 1.25;
+  color: #102f53;
+  font-weight: 800;
+  letter-spacing: -.8px;
+  margin: 0 0 20px;
+}
+
+.mic-problem p,
+.mic-heading > p,
+.mic-why p {
+  color: #607188;
+  line-height: 1.85;
+  font-size: 15px;
+}
+
+.mic-question-card {
+  background: #fff;
+  padding: 34px;
+  border-radius: 17px;
+  box-shadow: 0 15px 50px rgba(18, 55, 90, .09);
+  border: 1px solid #e5edf4;
+}
+
+.mic-question-card h3 {
+  font-size: 20px;
+  color: #12385f;
+  margin: 0 0 23px;
+}
+
+.mic-question {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  padding: 12px 0;
+  border-bottom: 1px solid #edf2f6;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #40546d;
+}
+
+.mic-question svg {
+  color: #0caa9d;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.mic-text-link {
+  display: inline-flex;
+  gap: 9px;
+  align-items: center;
+  margin-top: 23px;
+  color: #078e91;
+  text-decoration: none;
+  font-weight: 800;
+}
+
+.mic-text-link:hover {
+  color: #075a75;
+}
+
+/* SERVICES */
+
+.mic-services {
+  padding: 95px 0;
+  background: #fff;
+}
+
+.mic-heading {
+  text-align: center;
+  max-width: 740px;
+  margin: 0 auto 48px;
+}
+
+.mic-heading > p {
+  margin: 0 auto;
+}
+
+.mic-service-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 23px;
+}
+
+.mic-service-card {
+  padding: 31px 27px;
+  background: #fff;
+  border: 1px solid #e5edf4;
+  border-radius: 15px;
+  box-shadow: 0 8px 27px rgba(15, 52, 86, .055);
+  transition: .3s ease;
+}
+
+.mic-service-card:hover {
+  transform: translateY(-7px);
+  border-color: #51cfc3;
+  box-shadow: 0 17px 35px rgba(15, 90, 110, .12);
+}
+
+.mic-service-icon,
+.mic-option-icon {
+  width: 58px;
+  height: 58px;
+  display: grid;
+  place-items: center;
+  border-radius: 15px;
+  color: #078f91;
+  background: #e4f8f5;
+  margin-bottom: 22px;
+}
+
+.mic-service-card h3,
+.mic-option-card h3 {
+  font-size: 18px;
+  color: #12385f;
+  margin: 0 0 12px;
+  line-height: 1.4;
+}
+
+.mic-service-card p,
+.mic-option-card p {
+  color: #68788c;
+  line-height: 1.8;
+  font-size: 14px;
+  margin: 0;
+}
+
+/* COLLEGE OPTIONS */
+
+.mic-options {
+  padding: 95px 0;
+  background: #f2f7fb;
+}
+
+.mic-option-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 23px;
+}
+
+.mic-option-card {
+  padding: 32px;
+  border-radius: 16px;
+  background: #fff;
+  border: 1px solid #e2ebf2;
+  box-shadow: 0 9px 28px rgba(15, 52, 86, .06);
+  transition: .3s ease;
+}
+
+.mic-option-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 36px rgba(15, 52, 86, .12);
+}
+
+.mic-option-icon {
+  color: #fff;
+  background: linear-gradient(135deg, #0b456f, #0ca99e);
+}
+
+.mic-note {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  padding: 21px 24px;
+  margin-top: 32px;
+  background: #e5f5f4;
+  border-left: 4px solid #0aa69b;
+  border-radius: 9px;
+}
+
+.mic-note svg {
+  color: #078f88;
+  flex-shrink: 0;
+}
+
+.mic-note p {
+  color: #39566a;
+  line-height: 1.75;
+  font-size: 13px;
+  margin: 0;
+}
+
+/* PROCESS */
+
+.mic-process {
+  padding: 95px 0;
+  background: #fff;
+}
+
+.mic-step-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 18px;
+}
+
+.mic-step {
+  position: relative;
+  padding: 25px 20px;
+  min-height: 180px;
+  border: 1px solid #e5edf4;
+  border-radius: 14px;
+  background: #f9fbfd;
+  transition: .25s ease;
+}
+
+.mic-step:hover {
+  background: #eaf9f7;
+  border-color: #45c9bd;
+  transform: translateY(-5px);
+}
+
+.mic-step-number {
+  font-family: 'Manrope', sans-serif;
+  font-size: 31px;
+  font-weight: 800;
+  color: #0a9d96;
+  margin-bottom: 18px;
+}
+
+.mic-step p {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.7;
+  color: #344e69;
+  margin: 0;
+}
+
+/* WHY MEDAMBITION */
+
+.mic-why {
+  padding: 95px 0;
+  color: #fff;
+  background: linear-gradient(125deg, #092c50, #10577a);
+}
+
+.mic-why-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 65px;
+  align-items: center;
+}
+
+.mic-why h2 {
+  color: #fff;
+}
+
+.mic-why p {
+  color: #d2e2ed;
+}
+
+.mic-why .mic-label {
+  color: #48dfcf;
+}
+
+.mic-why-list {
+  padding: 30px;
+  background: rgba(255,255,255,.08);
+  border: 1px solid rgba(255,255,255,.17);
+  border-radius: 16px;
+}
+
+.mic-why-list div {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  padding: 13px 0;
+  color: #f2f8fc;
+  font-size: 14px;
+  line-height: 1.6;
+  border-bottom: 1px solid rgba(255,255,255,.12);
+}
+
+.mic-why-list div:last-child {
+  border-bottom: 0;
+}
+
+.mic-why-list svg {
+  color: #4be0cf;
+  flex-shrink: 0;
+}
+
+/* FINAL CTA */
+
+.mic-final-cta {
+  padding: 90px 20px;
+  text-align: center;
+  color: #fff;
+  background:
+    radial-gradient(circle at 10% 10%, rgba(37, 206, 190, .19), transparent 32%),
+    linear-gradient(120deg, #087e89, #07385f);
+}
+
+.mic-final-content {
+  max-width: 790px;
+  margin: 0 auto;
+}
+
+.mic-final-cta .mic-label {
+  color: #7cf0df;
+}
+
+.mic-final-cta h2 {
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(30px, 4vw, 44px);
+  line-height: 1.25;
+  margin: 0 0 18px;
+  color: #fff;
+}
+
+.mic-final-cta p {
+  color: #e1f0f3;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.mic-final-buttons {
+  justify-content: center;
+}
+
+.mic-btn-light {
+  color: #073a58;
+  background: #fff;
+}
+
+.mic-btn-light:hover {
+  background: #4ce0ce;
+  transform: translateY(-3px);
+}
+
+.mic-btn-outline {
+  color: #fff;
+  border: 1px solid rgba(255,255,255,.7);
+}
+
+.mic-btn-outline:hover {
+  background: rgba(255,255,255,.13);
+  transform: translateY(-3px);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .mic-problem-grid,
+  .mic-why-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .mic-service-grid,
+  .mic-option-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .mic-step-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .mic-hero {
+    min-height: 650px;
+    padding: 75px 6%;
+    background-position: 60% center;
+  }
+
+  .mic-hero h1 {
+    font-size: 37px;
+  }
+
+  .mic-hero-content > p {
+    font-size: 15px;
+  }
+
+  .mic-hero-buttons,
+  .mic-final-buttons {
+    flex-direction: column;
+  }
+
+  .mic-btn {
+    width: 100%;
+  }
+
+  .mic-trust-points {
+    flex-direction: column;
+    gap: 13px;
+  }
+
+  .mic-problem,
+  .mic-services,
+  .mic-options,
+  .mic-process,
+  .mic-why {
+    padding: 65px 0;
+  }
+
+  .mic-service-grid,
+  .mic-option-grid,
+  .mic-step-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .mic-question-card {
+    padding: 24px 20px;
+  }
+
+  .mic-heading {
+    margin-bottom: 32px;
+  }
+
+  .mic-note {
+    padding: 17px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mic-page *,
+  .mic-page *::before,
+  .mic-page *::after {
+    transition-duration: .01ms !important;
+    animation-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
