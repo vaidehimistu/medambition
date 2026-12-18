@@ -1,6 +1,7 @@
-/* =========================================
-   GLOBAL HEADER STYLES
-========================================= */
+
+/* =====================================
+   GLOBAL
+===================================== */
 
 .header-bar,
 .top-bar,
@@ -14,9 +15,9 @@
   box-sizing: border-box;
 }
 
-/* =========================================
-   TOP SOCIAL MEDIA BAR
-========================================= */
+/* =====================================
+   TOP BAR
+===================================== */
 
 .top-bar {
   width: 100%;
@@ -36,8 +37,7 @@
 }
 
 .top-social-section,
-.social-icons,
-.top-bar-actions {
+.social-icons {
   display: flex;
   align-items: center;
 }
@@ -48,7 +48,6 @@
 }
 
 .follow-label {
-  color: #fff;
   font-size: 12px;
   font-weight: 600;
 }
@@ -63,12 +62,12 @@
   justify-content: center;
   width: 29px;
   height: 29px;
-  border: 1px solid rgba(255, 255, 255, 0.35);
+  border: 1px solid rgba(255,255,255,.35);
   border-radius: 50%;
-  background: rgba(255, 255, 255, 0.08);
+  background: rgba(255,255,255,.08);
   color: #fff;
   text-decoration: none;
-  transition: all 0.25s ease;
+  transition: .25s ease;
 }
 
 .social-icon:hover {
@@ -84,7 +83,6 @@
   flex-wrap: wrap;
   gap: 9px;
   margin: 0;
-  color: #fff;
   font-size: 12px;
   text-align: center;
 }
@@ -97,11 +95,7 @@
 }
 
 .announcement-divider {
-  color: rgba(255, 255, 255, 0.5);
-}
-
-.top-bar-actions {
-  flex-shrink: 0;
+  color: rgba(255,255,255,.5);
 }
 
 .top-whatsapp {
@@ -112,7 +106,6 @@
   font-size: 12px;
   font-weight: 600;
   text-decoration: none;
-  transition: 0.2s ease;
 }
 
 .top-whatsapp svg {
@@ -124,9 +117,9 @@
   color: #36d28b;
 }
 
-/* =========================================
+/* =====================================
    MAIN HEADER
-========================================= */
+===================================== */
 
 .header-bar {
   position: sticky;
@@ -134,7 +127,7 @@
   z-index: 1000;
   width: 100%;
   background: #fff;
-  box-shadow: 0 3px 15px rgba(12, 35, 64, 0.08);
+  box-shadow: 0 3px 15px rgba(12,35,64,.08);
 }
 
 .header-container {
@@ -147,8 +140,6 @@
   min-height: 94px;
   margin: auto;
 }
-
-/* LOGO */
 
 .logo-container {
   display: flex;
@@ -165,9 +156,9 @@
   object-fit: contain;
 }
 
-/* =========================================
+/* =====================================
    DESKTOP NAVIGATION
-========================================= */
+===================================== */
 
 .main-nav {
   display: flex;
@@ -177,7 +168,7 @@
   gap: 15px;
 }
 
-.main-nav a {
+.main-nav > a {
   position: relative;
   padding: 10px 0;
   color: #26364b;
@@ -185,10 +176,10 @@
   font-weight: 600;
   text-decoration: none;
   white-space: nowrap;
-  transition: color 0.2s ease;
+  transition: color .2s ease;
 }
 
-.main-nav a::after {
+.main-nav > a::after {
   position: absolute;
   bottom: 2px;
   left: 0;
@@ -197,22 +188,22 @@
   border-radius: 3px;
   background: #1269b0;
   content: "";
-  transition: width 0.25s ease;
+  transition: width .25s ease;
 }
 
-.main-nav a:hover,
-.main-nav a.active {
+.main-nav > a:hover,
+.main-nav > a.active {
   color: #1269b0;
 }
 
-.main-nav a:hover::after,
-.main-nav a.active::after {
+.main-nav > a:hover::after,
+.main-nav > a.active::after {
   width: 100%;
 }
 
-/* Hide mobile-only navigation icons on desktop */
-
-.mobile-nav-icon {
+.mobile-nav-icon,
+.mobile-nav-arrow,
+.mobile-menu-heading {
   display: none;
 }
 
@@ -220,13 +211,9 @@
   flex: 1;
 }
 
-.mobile-nav-arrow {
-  display: none;
-}
-
-/* =========================================
+/* =====================================
    HEADER ACTIONS
-========================================= */
+===================================== */
 
 .header-actions {
   display: flex;
@@ -277,7 +264,7 @@
   font-weight: 700;
   white-space: nowrap;
   cursor: pointer;
-  transition: all 0.25s ease;
+  transition: .25s ease;
 }
 
 .header-book-btn:hover {
@@ -285,36 +272,41 @@
   background: #0b4d86;
 }
 
-/* =========================================
+/* =====================================
    MOBILE MENU BUTTON
-========================================= */
+===================================== */
 
 .menu-toggle {
   display: none;
   align-items: center;
   justify-content: center;
-  width: 43px;
-  height: 43px;
-  border: 0;
-  border-radius: 8px;
-  background: #edf4fc;
+  width: 44px;
+  height: 44px;
+  border: 1px solid #e5eaf1;
+  border-radius: 10px;
+  background: #f5f8fc;
   color: #123d72;
   cursor: pointer;
-  transition: all 0.25s ease;
+  transition: .2s ease;
 }
 
-.menu-toggle:hover {
-  background: #dcecff;
-  color: #1269b0;
+.menu-toggle.active {
+  background: #fff0f0;
+  border-color: #ffd1d1;
+  color: #e32636;
+}
+
+.mobile-close-btn {
+  display: none;
 }
 
 .mobile-book-btn {
   display: none;
 }
 
-/* =========================================
+/* =====================================
    COUNSELLING MODAL
-========================================= */
+===================================== */
 
 .modal-overlay {
   position: fixed;
@@ -325,7 +317,8 @@
   justify-content: center;
   padding: 20px;
   overflow-y: auto;
-  background: rgba(5, 20, 45, 0.72);
+  background: rgba(5,20,45,.75);
+  backdrop-filter: blur(4px);
 }
 
 .modal-container {
@@ -335,10 +328,10 @@
   max-height: 90vh;
   padding: 30px;
   overflow-y: auto;
-  border-radius: 13px;
+  border-radius: 16px;
   background: #fff;
-  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
-  animation: modalAppear 0.25s ease;
+  box-shadow: 0 20px 60px rgba(0,0,0,.25);
+  animation: modalAppear .25s ease;
 }
 
 @keyframes modalAppear {
@@ -352,8 +345,6 @@
     transform: translateY(0);
   }
 }
-
-/* MODAL HEADER */
 
 .modal-header {
   display: flex;
@@ -385,31 +376,32 @@
   line-height: 1.5;
 }
 
-/* CLOSE BUTTON */
+/* RED POPUP CLOSE X */
 
 .modal-close {
   display: flex;
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
-  width: 36px;
-  height: 36px;
+  width: 40px;
+  height: 40px;
   border: 0;
   border-radius: 50%;
-  background: #edf4fc;
-  color: #173d69;
+  background: #fff0f0;
+  color: #e32636;
   cursor: pointer;
-  transition: all 0.2s ease;
+  transition: all .25s ease;
 }
 
 .modal-close:hover {
-  background: #1769aa;
+  transform: rotate(90deg);
+  background: #e32636;
   color: #fff;
 }
 
-/* =========================================
-   COUNSELLING FORM
-========================================= */
+/* =====================================
+   FORM
+===================================== */
 
 .counselling-form {
   display: flex;
@@ -441,29 +433,31 @@
 .form-field select {
   width: 100%;
   min-width: 0;
-  height: 44px;
+  height: 46px;
   padding: 0 12px;
   border: 1px solid #d7e0eb;
-  border-radius: 6px;
+  border-radius: 7px;
   outline: none;
   background: #fff;
   color: #26364b;
   font-family: inherit;
   font-size: 13px;
-  transition: all 0.2s ease;
+  transition: .2s ease;
+}
+
+.form-field input:focus,
+.form-field select:focus {
+  border-color: #1769aa;
+  box-shadow: 0 0 0 3px rgba(23,105,170,.1);
 }
 
 .form-field input::placeholder {
   color: #9aa5b4;
 }
 
-.form-field input:focus,
-.form-field select:focus {
-  border-color: #1769aa;
-  box-shadow: 0 0 0 3px rgba(23, 105, 170, 0.1);
-}
-
-/* SUBMIT BUTTON */
+/* =====================================
+   SUBMIT BUTTON
+===================================== */
 
 .submit-btn {
   display: flex;
@@ -474,13 +468,13 @@
   min-height: 49px;
   margin-top: 5px;
   border: 0;
-  border-radius: 6px;
+  border-radius: 7px;
   background: #159b61;
   color: #fff;
   font-size: 14px;
   font-weight: 700;
   cursor: pointer;
-  transition: background 0.2s ease;
+  transition: .2s ease;
 }
 
 .submit-btn svg {
@@ -499,9 +493,9 @@
   text-align: center;
 }
 
-/* =========================================
-   TABLET RESPONSIVENESS
-========================================= */
+/* =====================================
+   TABLET
+===================================== */
 
 @media (max-width: 1200px) {
   .header-container {
@@ -513,10 +507,10 @@
   }
 
   .main-nav {
-    gap: 17px;
+    gap: 12px;
   }
 
-  .main-nav a {
+  .main-nav > a {
     font-size: 13px;
   }
 
@@ -534,17 +528,18 @@
   }
 }
 
-/* =========================================
-   MOBILE NAVIGATION
-========================================= */
+/* =====================================
+   MODERN MOBILE NAVIGATION
+===================================== */
 
 @media (max-width: 950px) {
+
   .header-container {
-    min-height: 78px;
+    min-height: 76px;
   }
 
   .site-logo {
-    width: 175px;
+    width: 170px;
   }
 
   .header-actions {
@@ -559,7 +554,7 @@
     display: flex;
   }
 
-  /* Mobile dropdown menu */
+  /* MOBILE DROPDOWN */
 
   .main-nav {
     position: absolute;
@@ -573,23 +568,26 @@
     align-items: stretch;
     gap: 0;
 
-    max-height: calc(100vh - 100px);
-    padding: 12px 5% 20px;
+    max-height: calc(100dvh - 76px);
+    padding: 12px 5% 22px;
     overflow-y: auto;
 
-    border-top: 1px solid #e7edf4;
+    border-top: 1px solid #edf0f5;
+    border-radius: 0 0 16px 16px;
+
     background: #fff;
-    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+    box-shadow: 0 15px 30px rgba(0,0,0,.14);
 
     visibility: hidden;
     opacity: 0;
     pointer-events: none;
-    transform: translateY(-10px);
+
+    transform: translateY(-12px);
 
     transition:
-      opacity 0.25s ease,
-      transform 0.25s ease,
-      visibility 0.25s ease;
+      opacity .25s ease,
+      transform .25s ease,
+      visibility .25s ease;
   }
 
   .main-nav.open {
@@ -599,47 +597,80 @@
     transform: translateY(0);
   }
 
-  /* Mobile navigation links */
+  /* MOBILE MENU TITLE */
 
-  .main-nav a {
+  .mobile-menu-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 7px 5px 15px;
+    margin-bottom: 5px;
+    border-bottom: 1px solid #edf0f5;
+    color: #123d72;
+    font-size: 16px;
+    font-weight: 800;
+  }
+
+  /* RED X CLOSE BUTTON */
+
+  .mobile-close-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    border: none;
+    border-radius: 50%;
+    background: #fff0f0;
+    color: #e32636;
+    cursor: pointer;
+    transition: .25s ease;
+  }
+
+  .mobile-close-btn:hover {
+    background: #e32636;
+    color: #fff;
+    transform: rotate(90deg);
+  }
+
+  /* MOBILE LINKS */
+
+  .main-nav > a {
     display: flex;
     align-items: center;
     gap: 14px;
     width: 100%;
-    padding: 12px 10px;
+    min-height: 57px;
+    padding: 9px 10px;
     border-bottom: 1px solid #edf0f5;
-    border-radius: 8px;
+    border-radius: 9px;
     color: #26364b;
     font-size: 15px;
     font-weight: 600;
     text-decoration: none;
-    white-space: normal;
-    transition: all 0.25s ease;
+    transition: .2s ease;
   }
 
-  .main-nav a::after {
+  .main-nav > a::after {
     display: none;
   }
 
-  .main-nav a:hover,
-  .main-nav a.active {
-    background: #f2f7ff;
+  .main-nav > a:hover,
+  .main-nav > a.active {
+    background: #f1f6ff;
     color: #1269b0;
   }
-
-  /* Icon background */
 
   .mobile-nav-icon {
     display: flex;
     align-items: center;
     justify-content: center;
     flex-shrink: 0;
-    width: 38px;
-    height: 38px;
-    border-radius: 11px;
+    width: 39px;
+    height: 39px;
+    border-radius: 10px;
     background: #edf5ff;
     color: #1269b0;
-    transition: all 0.25s ease;
   }
 
   .mobile-nav-label {
@@ -649,21 +680,22 @@
   .mobile-nav-arrow {
     display: block;
     flex-shrink: 0;
-    color: #1269b0;
-    transition: transform 0.25s ease;
+    color: #8a9bb0;
+    transition: .2s ease;
   }
 
-  .main-nav a:hover .mobile-nav-icon,
-  .main-nav a.active .mobile-nav-icon {
+  .main-nav > a:hover .mobile-nav-arrow {
+    transform: translateX(4px);
+    color: #1269b0;
+  }
+
+  .main-nav > a:hover .mobile-nav-icon,
+  .main-nav > a.active .mobile-nav-icon {
     background: #1269b0;
     color: #fff;
   }
 
-  .main-nav a:hover .mobile-nav-arrow {
-    transform: translateX(4px);
-  }
-
-  /* Mobile counselling button */
+  /* MOBILE COUNSELLING BUTTON */
 
   .mobile-book-btn {
     display: flex;
@@ -671,16 +703,16 @@
     justify-content: center;
     gap: 8px;
     width: 100%;
-    min-height: 47px;
-    margin-top: 15px;
-    border: 0;
-    border-radius: 8px;
+    min-height: 49px;
+    margin-top: 16px;
+    border: none;
+    border-radius: 9px;
     background: #1769aa;
     color: #fff;
     font-size: 14px;
     font-weight: 700;
     cursor: pointer;
-    transition: background 0.2s ease;
+    transition: .2s ease;
   }
 
   .mobile-book-btn:hover {
@@ -692,11 +724,12 @@
   }
 }
 
-/* =========================================
+/* =====================================
    SMALL MOBILE
-========================================= */
+===================================== */
 
 @media (max-width: 600px) {
+
   .top-bar {
     padding: 9px 0;
   }
@@ -729,10 +762,6 @@
     height: 14px;
   }
 
-  .top-bar-actions {
-    margin-left: 5px;
-  }
-
   .top-whatsapp {
     font-size: 11px;
   }
@@ -746,11 +775,12 @@
 
   .header-container {
     width: 94%;
-    min-height: 70px;
+    min-height: 68px;
+    gap: 8px;
   }
 
   .site-logo {
-    width: 150px;
+    width: 145px;
   }
 
   .header-book-btn {
@@ -768,30 +798,45 @@
     height: 39px;
   }
 
+  /* MOBILE MODAL */
+
   .modal-overlay {
+    align-items: center;
     padding: 12px;
   }
 
   .modal-container {
-    max-height: 94vh;
+    max-height: 94dvh;
     padding: 22px 17px;
+    border-radius: 13px;
   }
 
   .modal-header h2 {
     font-size: 21px;
   }
 
+  .modal-close {
+    width: 36px;
+    height: 36px;
+  }
+
   .form-grid {
     grid-template-columns: 1fr;
     gap: 15px;
   }
+
+  .submit-btn {
+    min-height: 47px;
+    font-size: 13px;
+  }
 }
 
-/* =========================================
+/* =====================================
    VERY SMALL MOBILE
-========================================= */
+===================================== */
 
 @media (max-width: 380px) {
+
   .site-logo {
     width: 125px;
   }
@@ -802,7 +847,7 @@
   }
 
   .header-container {
-    gap: 8px;
+    gap: 7px;
   }
 
   .main-nav {
@@ -811,14 +856,15 @@
   }
 }
 
-/* =========================================
+/* =====================================
    ACCESSIBILITY
-========================================= */
+===================================== */
 
 .main-nav a:focus-visible,
 .menu-toggle:focus-visible,
 .header-book-btn:focus-visible,
 .mobile-book-btn:focus-visible,
+.mobile-close-btn:focus-visible,
 .modal-close:focus-visible,
 .submit-btn:focus-visible {
   outline: 3px solid #69aef0;
@@ -830,8 +876,128 @@
   .main-nav a,
   .mobile-nav-icon,
   .mobile-nav-arrow,
-  .modal-container {
+  .modal-container,
+  .modal-close {
     animation: none;
     transition: none;
   }
+}
+/* Modern red close button */
+
+.modal-close {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+
+  width: 42px;
+  height: 42px;
+
+  border: none;
+  border-radius: 50%;
+
+  background: #fff1f2;
+  color: #e11d48;
+
+  cursor: pointer;
+
+  transition: all 0.25s ease;
+}
+
+.modal-close svg {
+  display: block;
+  width: 23px;
+  height: 23px;
+  stroke: #e11d48;
+  stroke-width: 2.8;
+}
+
+.modal-close:hover {
+  background: #e11d48;
+  transform: rotate(90deg);
+}
+
+.modal-close:hover svg {
+  stroke: #ffffff;
+}
+.menu-toggle {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+
+  border: 1px solid #dbe5f0;
+  border-radius: 10px;
+
+  background: #edf5ff;
+  color: #1269b0;
+
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.menu-toggle svg {
+  display: block;
+  width: 27px;
+  height: 27px;
+}
+
+.menu-toggle.active {
+  background: #fff0f0;
+  border-color: #ffd1d1;
+  color: #e32636;
+}
+
+.menu-toggle.active:hover {
+  background: #e32636;
+  color: #ffffff;
+}
+
+@media (max-width: 950px) {
+  .menu-toggle {
+    display: flex;
+  }
+}
+.modal-close {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+
+  flex-shrink: 0;
+  width: 42px;
+  height: 42px;
+  padding: 0;
+
+  border: 1px solid #ffd1d1;
+  border-radius: 50%;
+
+  background: #fff0f0;
+  color: #e32636;
+
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.modal-close svg {
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+
+  width: 23px !important;
+  height: 23px !important;
+
+  stroke: #e32636 !important;
+  stroke-width: 3px !important;
+  fill: none !important;
+}
+
+.modal-close:hover {
+  background: #e32636;
+  border-color: #e32636;
+}
+
+.modal-close:hover svg {
+  stroke: #ffffff !important;
 }

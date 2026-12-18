@@ -1,3 +1,4 @@
+
 import React, { useState, useEffect } from "react";
 
 import {
@@ -75,43 +76,17 @@ function Header() {
   ];
 
   const states = [
-    "Andhra Pradesh",
-    "Arunachal Pradesh",
-    "Assam",
-    "Bihar",
-    "Chhattisgarh",
-    "Goa",
-    "Gujarat",
-    "Haryana",
-    "Himachal Pradesh",
-    "Jharkhand",
-    "Karnataka",
-    "Kerala",
-    "Madhya Pradesh",
-    "Maharashtra",
-    "Manipur",
-    "Meghalaya",
-    "Mizoram",
-    "Nagaland",
-    "Odisha",
-    "Punjab",
-    "Rajasthan",
-    "Sikkim",
-    "Tamil Nadu",
-    "Telangana",
-    "Tripura",
-    "Uttar Pradesh",
-    "Uttarakhand",
-    "West Bengal",
-    "Delhi",
-    "Other",
+    "Andhra Pradesh", "Arunachal Pradesh", "Assam", "Bihar",
+    "Chhattisgarh", "Goa", "Gujarat", "Haryana", "Himachal Pradesh",
+    "Jharkhand", "Karnataka", "Kerala", "Madhya Pradesh",
+    "Maharashtra", "Manipur", "Meghalaya", "Mizoram", "Nagaland",
+    "Odisha", "Punjab", "Rajasthan", "Sikkim", "Tamil Nadu",
+    "Telangana", "Tripura", "Uttar Pradesh", "Uttarakhand",
+    "West Bengal", "Delhi", "Other",
   ];
 
   const closeMenu = () => setMenuOpen(false);
-
-  const toggleMenu = () => {
-    setMenuOpen((previous) => !previous);
-  };
+  const toggleMenu = () => setMenuOpen(prev => !prev);
 
   const openCounsellingForm = () => {
     closeMenu();
@@ -122,7 +97,6 @@ function Header() {
     setShowForm(false);
   };
 
-  // Close menu and modal with Escape key
   useEffect(() => {
     const handleEscape = (event) => {
       if (event.key === "Escape") {
@@ -138,25 +112,18 @@ function Header() {
     };
   }, []);
 
-  // Prevent background scrolling while modal is open
   useEffect(() => {
-    if (showForm) {
-      document.body.style.overflow = "hidden";
-    } else {
-      document.body.style.overflow = "";
-    }
+    document.body.style.overflow = showForm ? "hidden" : "";
 
     return () => {
       document.body.style.overflow = "";
     };
   }, [showForm]);
 
-  // Submit enquiry through WhatsApp
   const handleSubmit = (event) => {
     event.preventDefault();
 
-    const form = event.currentTarget;
-    const formData = new FormData(form);
+    const formData = new FormData(event.currentTarget);
 
     const name = formData.get("name")?.trim();
     const phone = formData.get("phone")?.trim();
@@ -185,16 +152,17 @@ Please contact me for admission guidance.
 
     window.open(whatsappURL, "_blank", "noopener,noreferrer");
 
-    form.reset();
+    event.currentTarget.reset();
     closeCounsellingForm();
   };
 
   return (
     <>
-      {/* TOP SOCIAL MEDIA BAR */}
+      {/* TOP BAR */}
 
       <div className="top-bar">
         <div className="top-bar-content">
+
           <div className="top-social-section">
             <span className="follow-label">Follow Us:</span>
 
@@ -207,7 +175,6 @@ Please contact me for admission guidance.
                   rel="noopener noreferrer"
                   className={`social-icon ${social.name.toLowerCase()}`}
                   aria-label={`Visit MedAmbition on ${social.name}`}
-                  title={social.name}
                 >
                   {social.icon}
                 </a>
@@ -222,26 +189,24 @@ Please contact me for admission guidance.
             Expert Student & Parent Guidance
           </p>
 
-          <div className="top-bar-actions">
-            <a
-              href={`https://wa.me/${phoneNumber}`}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="top-whatsapp"
-              aria-label="Contact MedAmbition on WhatsApp"
-            >
-              <FaWhatsapp />
-              <span>WhatsApp Us</span>
-            </a>
-          </div>
+          <a
+            href={`https://wa.me/${phoneNumber}`}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="top-whatsapp"
+          >
+            <FaWhatsapp />
+            <span>WhatsApp Us</span>
+          </a>
+
         </div>
       </div>
 
       {/* MAIN HEADER */}
 
       <header className="header-bar">
+
         <div className="header-container">
-          {/* LOGO */}
 
           <NavLink
             to="/"
@@ -251,7 +216,7 @@ Please contact me for admission guidance.
           >
             <img
               src={logo}
-              alt="MedAmbition - Medical Education"
+              alt="MedAmbition Medical Education"
               className="site-logo"
             />
           </NavLink>
@@ -263,6 +228,13 @@ Please contact me for admission guidance.
             className={`main-nav ${menuOpen ? "open" : ""}`}
             aria-label="Main navigation"
           >
+
+            <div className="mobile-menu-heading">
+              <span>Explore MedAmbition</span>
+
+              
+            </div>
+
             {navLinks.map((link) => (
               <NavLink
                 key={link.label}
@@ -283,7 +255,7 @@ Please contact me for admission guidance.
 
                 <ChevronRight
                   className="mobile-nav-arrow"
-                  size={17}
+                  size={18}
                 />
               </NavLink>
             ))}
@@ -294,13 +266,15 @@ Please contact me for admission guidance.
               onClick={openCounsellingForm}
             >
               Book Free Counselling
-              <ChevronRight size={17} />
+              <ChevronRight size={18} />
             </button>
+
           </nav>
 
-          {/* CONTACT DETAILS */}
+          {/* DESKTOP ACTIONS */}
 
           <div className="header-actions">
+
             <a
               href={`tel:+${phoneNumber}`}
               className="call-now"
@@ -321,20 +295,26 @@ Please contact me for admission guidance.
               Get Counselling
               <ChevronRight size={18} />
             </button>
+
           </div>
 
-          {/* MOBILE MENU BUTTON */}
+          {/* MOBILE MENU TOGGLE */}
 
-          <button
-            type="button"
-            className="menu-toggle"
-            onClick={toggleMenu}
-            aria-label={menuOpen ? "Close menu" : "Open menu"}
-            aria-expanded={menuOpen}
-            aria-controls="main-navigation"
-          >
-            {menuOpen ? <X size={26} /> : <Menu size={26} />}
-          </button>
+        <button
+  type="button"
+  className={`menu-toggle ${menuOpen ? "active" : ""}`}
+  onClick={toggleMenu}
+  aria-label={menuOpen ? "Close menu" : "Open menu"}
+  aria-expanded={menuOpen}
+  aria-controls="main-navigation"
+>
+  {menuOpen ? (
+    <X size={27} strokeWidth={2.8} />
+  ) : (
+    <Menu size={27} strokeWidth={2.5} />
+  )}
+</button>
+
         </div>
       </header>
 
@@ -352,7 +332,9 @@ Please contact me for admission guidance.
             aria-labelledby="modal-title"
             onClick={(event) => event.stopPropagation()}
           >
+
             <div className="modal-header">
+
               <div>
                 <span className="modal-eyebrow">
                   MEDAMBITION
@@ -367,21 +349,25 @@ Please contact me for admission guidance.
                 </p>
               </div>
 
-              <button
-                type="button"
-                className="modal-close"
-                onClick={closeCounsellingForm}
-                aria-label="Close form"
-              >
-                <X size={22} />
-              </button>
+              {/* RED CLOSE X */}
+<button
+  type="button"
+  className="modal-close"
+  onClick={closeCounsellingForm}
+  aria-label="Close form"
+>
+  <X
+    size={23}
+    strokeWidth={3}
+    color="#e32636"
+  />
+</button>
             </div>
 
             <form
               className="counselling-form"
               onSubmit={handleSubmit}
             >
-              {/* NAME */}
 
               <div className="form-field">
                 <label htmlFor="student-name">
@@ -399,9 +385,8 @@ Please contact me for admission guidance.
                 />
               </div>
 
-              {/* PHONE AND EMAIL */}
-
               <div className="form-grid">
+
                 <div className="form-field">
                   <label htmlFor="student-phone">
                     Mobile Number *
@@ -415,7 +400,6 @@ Please contact me for admission guidance.
                     pattern="[6-9][0-9]{9}"
                     maxLength={10}
                     inputMode="numeric"
-                    autoComplete="tel-national"
                     required
                   />
                 </div>
@@ -430,14 +414,13 @@ Please contact me for admission guidance.
                     name="email"
                     type="email"
                     placeholder="Your email"
-                    autoComplete="email"
                   />
                 </div>
+
               </div>
 
-              {/* COURSE AND STATE */}
-
               <div className="form-grid">
+
                 <div className="form-field">
                   <label htmlFor="student-course">
                     Course Interested In *
@@ -449,29 +432,14 @@ Please contact me for admission guidance.
                     defaultValue=""
                     required
                   >
-                    <option value="" disabled>
-                      Select Course
-                    </option>
-
-                    <option value="MBBS India">
-                      MBBS in India
-                    </option>
-
-                    <option value="MBBS Abroad">
-                      MBBS Abroad
-                    </option>
-
-                    <option value="BDS">
-                      BDS
-                    </option>
-
+                    <option value="" disabled>Select Course</option>
+                    <option value="MBBS India">MBBS in India</option>
+                    <option value="MBBS Abroad">MBBS Abroad</option>
+                    <option value="BDS">BDS</option>
                     <option value="Other Healthcare Courses">
                       Other Healthcare Courses
                     </option>
-
-                    <option value="PG Medical">
-                      PG Medical
-                    </option>
+                    <option value="PG Medical">PG Medical</option>
                   </select>
                 </div>
 
@@ -486,9 +454,7 @@ Please contact me for admission guidance.
                     defaultValue=""
                     required
                   >
-                    <option value="" disabled>
-                      Select State
-                    </option>
+                    <option value="" disabled>Select State</option>
 
                     {states.map((state) => (
                       <option key={state} value={state}>
@@ -497,9 +463,8 @@ Please contact me for admission guidance.
                     ))}
                   </select>
                 </div>
-              </div>
 
-              {/* COUNSELLING MODE */}
+              </div>
 
               <div className="form-field">
                 <label htmlFor="session-type">
@@ -512,25 +477,12 @@ Please contact me for admission guidance.
                   defaultValue=""
                   required
                 >
-                  <option value="" disabled>
-                    Select Session
-                  </option>
-
-                  <option value="Phone Call">
-                    Phone Call
-                  </option>
-
-                  <option value="Video Call">
-                    Video Call
-                  </option>
-
-                  <option value="Office Visit">
-                    Office Visit
-                  </option>
+                  <option value="" disabled>Select Session</option>
+                  <option value="Phone Call">Phone Call</option>
+                  <option value="Video Call">Video Call</option>
+                  <option value="Office Visit">Office Visit</option>
                 </select>
               </div>
-
-              {/* SUBMIT */}
 
               <button
                 type="submit"
@@ -542,13 +494,14 @@ Please contact me for admission guidance.
 
               <p className="form-note">
                 Your enquiry will open in WhatsApp.
-                Please send the prepared message to complete
-                your enquiry.
+                Please send the prepared message to complete your enquiry.
               </p>
+
             </form>
           </div>
         </div>
       )}
+
     </>
   );
 }
