@@ -10,7 +10,6 @@ import {
   Phone,
   Mail,
   GraduationCap,
-  Globe,
 } from "lucide-react";
 
 import "./Home.css";
