@@ -12,7 +12,7 @@
 
 .page-hero h1 {
   font-size: 2.8rem;
-  background: linear-gradient(90deg, #ffd633, #ffffff);
+  background: linear-gradient(90deg, #ffd633, #000);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   margin-bottom: 0.5rem;
@@ -51,7 +51,7 @@ section {
 
 section h2 {
   font-size: 2rem;
-  background: linear-gradient(90deg, #012e61, #0056b3, #00bfa6);
+  background: linear-gradient(90deg, #f40505, #0056b3, #00bfa6);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   margin-bottom: 1rem;

@@ -7,7 +7,7 @@ function MbbsRussia() {
     <div className="mbbs-russia-page">
       {/* Hero Section */}
       <div className="page-hero">
-        <h1>Study MBBS in Russia 2025-26</h1>
+        <h1>Study MBBS in Russia 2026-27</h1>
         <p>
           For many Indian students, pursuing MBBS abroad is an attractive and affordable option. Russian medical universities offer a globally recognized curriculum, affordable fees, and practical internships.
         </p>
@@ -72,7 +72,7 @@ function MbbsRussia() {
 
       {/* Universities Table */}
       <section className="universities">
-        <h2>Top MBBS Universities in Russia 2025-26</h2>
+        <h2>Top MBBS Universities in Russia 2026-27</h2>
         <table>
           <thead>
             <tr>

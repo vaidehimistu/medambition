@@ -1,182 +1,434 @@
-/* University Carousel Section with Gradient Background */
 
 .university-carousel-section {
-  padding: 5rem 6%;
-  background: linear-gradient(180deg, #eef4ff 0%, #ffffff 100%);
-  text-align: center;
-  position: relative;
+  width: 100%;
+  padding: 85px 5%;
+  background: #f5f8fc;
   overflow: hidden;
 }
 
-/* Soft animated radial background */
-.university-carousel-section::before {
-  content: "";
-  position: absolute;
-  top: -50%;
-  left: -50%;
-  width: 200%;
-  height: 200%;
-  background: radial-gradient(circle at center, rgba(0, 115, 230, 0.07), transparent 70%);
-  animation: floatBg 10s infinite linear;
-  z-index: 0;
+.university-container {
+  max-width: 1250px;
+  margin: 0 auto;
 }
 
-/* Title with gradient text */
-.carousel-title {
-  font-size: 2.2rem;
-  font-weight: 700;
-  margin-bottom: 0.5rem;
-  background: linear-gradient(90deg, #012e61, #0056b3, #00bfa6);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  position: relative;
-  z-index: 1;
+/* Heading */
+
+.university-heading {
+  max-width: 780px;
+  margin: 0 auto 38px;
+  text-align: center;
 }
 
-/* Subtitle */
-.carousel-description {
-  color: #333;
-  max-width: 700px;
-  margin: 0 auto 2rem auto;
-  font-size: 1rem;
-  line-height: 1.6;
-  position: relative;
-  z-index: 1;
-}
-
-/* Country Chips */
-.top-countries-list {
-  display: flex;
-  flex-wrap: wrap;
+.university-eyebrow {
+  display: inline-flex;
+  align-items: center;
   justify-content: center;
-  gap: 1rem;
-  margin-bottom: 2rem;
-  position: relative;
-  z-index: 1;
+  gap: 9px;
+  margin-bottom: 15px;
+  color: #1684d5;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
 }
 
-.country-chip {
-  background: linear-gradient(135deg, #e6f0ff, #ffffff);
-  border: 1px solid #0073e6;
-  color: #012e61;
-  padding: 0.75rem 1.25rem;
-  border-radius: 25px;
-  font-weight: 500;
+.university-heading h2 {
+  margin: 0 0 18px;
+  color: #102c50;
+  font-size: clamp(29px, 4vw, 42px);
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.university-heading h2 span {
+  display: block;
+  color: #1684d5;
+}
+
+.university-heading p {
+  max-width: 720px;
+  margin: 0 auto;
+  color: #62748a;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* Region Filters */
+
+.university-region-filters {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.region-filter {
+  padding: 12px 25px;
+  border: 1px solid #d7e2ee;
+  border-radius: 30px;
+  background: #fff;
+  color: #294562;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
   transition: all 0.3s ease;
 }
 
-.country-chip:hover,
-.country-chip.active {
-  background: linear-gradient(135deg, #0073e6, #0056b3);
+.region-filter:hover {
+  border-color: #1684d5;
+  color: #1684d5;
+  transform: translateY(-2px);
+}
+
+.region-filter.active {
+  border-color: #126fc1;
+  background: linear-gradient(135deg, #123c70, #1684d5);
   color: #fff;
-  cursor: pointer;
-  border-color: #0056b3;
+  box-shadow: 0 6px 16px rgba(18, 111, 193, 0.2);
 }
 
-/* University Cards */
-.university-card {
-  background: #ffffff;
-  border-radius: 18px;
-  overflow: hidden;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
-  transition: transform 0.4s ease, box-shadow 0.4s ease;
-  text-align: center;
-  height: 100%;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  position: relative;
-  animation: fadeUp 0.6s ease both;
-}
+/* Country Filters */
 
-/* Soft hover effect */
-.university-card:hover {
-  transform: translateY(-8px) scale(1.02);
-  box-shadow: 0 15px 40px rgba(0, 115, 230, 0.15);
-}
-
-/* Card Image */
-.university-card img {
-  width: 100%;
-  height: 200px;
-  object-fit: cover;
-  border-radius: 12px 12px 0 0;
-}
-
-/* Card Title with gradient */
-.university-card h3 {
-  font-size: 1.1rem;
-  padding: 1rem;
-  font-weight: 600;
-  margin: 0;
-  background: linear-gradient(90deg, #012e61, #0056b3);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-  overflow: hidden;
-}
-
-/* Swiper Controls */
-.swiper {
-  padding-bottom: 2rem;
-  position: relative;
-  z-index: 1;
-}
-
-.swiper-slide {
+.university-country-filters {
   display: flex;
   justify-content: center;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin: 0 auto 32px;
 }
 
-.swiper-button-next,
-.swiper-button-prev {
+.country-filter {
+  padding: 9px 17px;
+  border: 1px solid #dce6f0;
+  border-radius: 22px;
+  background: #fff;
+  color: #52677f;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.country-filter:hover {
+  border-color: #1684d5;
+  color: #1684d5;
+}
+
+.country-filter.active {
+  border-color: #1684d5;
+  background: #e6f3ff;
+  color: #126fc1;
+}
+
+/* Slider */
+
+.university-slider-wrapper {
+  position: relative;
+  padding: 10px 35px 45px;
+}
+
+.university-slider-wrapper .swiper {
+  padding: 12px 5px 25px;
+}
+
+.university-slider-wrapper .swiper-slide {
+  display: flex;
+  height: auto;
+}
+
+/* University Card */
+
+.university-card {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-height: 390px;
+  overflow: hidden;
+  border: 1px solid #e5edf5;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 5px 22px rgba(20, 52, 87, 0.07);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.university-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 14px 32px rgba(20, 52, 87, 0.14);
+}
+
+/* Image */
+
+.university-image-wrapper {
+  position: relative;
+  width: 100%;
+  height: 205px;
+  overflow: hidden;
+  background: #dce8f3;
+}
+
+.university-image-wrapper img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.university-card:hover .university-image-wrapper img {
+  transform: scale(1.06);
+}
+
+/* Placeholder for images not yet supplied */
+
+.university-image-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #123c70, #1684d5);
   color: #fff;
-  background: #012e61;
+}
+
+.university-image-placeholder svg {
+  font-size: 42px;
+  opacity: 0.9;
+}
+
+.university-image-placeholder span {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.university-country-badge {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  padding: 7px 14px;
+  border-radius: 20px;
+  background: rgba(13, 48, 86, 0.92);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+/* Card Content */
+
+.university-card-content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 21px 20px 18px;
+}
+
+.university-location {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+  color: #1684d5;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.university-location svg {
+  flex-shrink: 0;
+  font-size: 13px;
+}
+
+.university-card-content h3 {
+  margin: 0;
+  color: #163657;
+  font-size: 17px;
+  font-weight: 750;
+  line-height: 1.5;
+}
+
+/* Card Bottom */
+
+.university-card-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: auto;
+  padding-top: 20px;
+  color: #1684d5;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.university-card-bottom svg {
+  font-size: 14px;
+  transition: transform 0.3s ease;
+}
+
+.university-card:hover .university-card-bottom svg {
+  transform: translateX(5px);
+}
+
+/* Swiper Navigation */
+
+.university-slider-wrapper .swiper-button-next,
+.university-slider-wrapper .swiper-button-prev {
+  width: 42px;
+  height: 42px;
+  border: 1px solid #dce7f2;
   border-radius: 50%;
-  width: 40px;
-  height: 40px;
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
-  transition: background 0.3s ease;
+  background: #fff;
+  color: #126fc1;
+  box-shadow: 0 4px 12px rgba(20, 52, 87, 0.1);
+  transition: all 0.3s ease;
 }
 
-.swiper-button-next:hover,
-.swiper-button-prev:hover {
-  background: #0073e6;
+.university-slider-wrapper .swiper-button-next:hover,
+.university-slider-wrapper .swiper-button-prev:hover {
+  border-color: #126fc1;
+  background: #126fc1;
+  color: #fff;
 }
 
-/* Fade-in animation */
-@keyframes fadeUp {
-  from { opacity: 0; transform: translateY(20px); }
-  to { opacity: 1; transform: translateY(0); }
+.university-slider-wrapper .swiper-button-next::after,
+.university-slider-wrapper .swiper-button-prev::after {
+  font-size: 15px;
+  font-weight: 900;
 }
 
-/* Responsive */
+/* Disclaimer */
+
+.university-disclaimer {
+  max-width: 1000px;
+  margin: 15px auto 0;
+  padding: 17px 22px;
+  border-left: 4px solid #1684d5;
+  border-radius: 6px;
+  background: #eaf3fc;
+}
+
+.university-disclaimer p {
+  margin: 0;
+  color: #52677f;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.university-disclaimer strong {
+  color: #173c65;
+}
+
+/* Image Credits */
+
+.university-image-credits {
+  margin-top: 15px;
+  text-align: center;
+}
+
+.university-image-credits p {
+  color: #718096;
+  font-size: 10px;
+  line-height: 1.7;
+}
+
+.university-image-credits a {
+  color: #1684d5;
+  text-decoration: underline;
+}
+
+/* Tablet */
+
 @media (max-width: 768px) {
-  .carousel-title {
-    font-size: 1.6rem;
-  }
-
-  .carousel-description {
-    font-size: 0.95rem;
-    padding: 0 1rem;
-  }
-
-  .university-card img {
-    height: 170px;
-  }
-
-  .university-card h3 {
-    font-size: 1rem;
-    padding: 0.75rem;
-  }
-
-  .country-chip {
-    font-size: 0.9rem;
-    padding: 0.5rem 1rem;
-  }
-
   .university-carousel-section {
-    padding: 2.5rem 1rem;
+    padding: 65px 4%;
+  }
+
+  .university-heading {
+    margin-bottom: 30px;
+  }
+
+  .university-heading p {
+    font-size: 14px;
+  }
+
+  .university-slider-wrapper {
+    padding: 10px 25px 35px;
+  }
+
+  .university-card {
+    min-height: 370px;
+  }
+
+  .university-image-wrapper {
+    height: 190px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 480px) {
+  .university-carousel-section {
+    padding: 50px 4%;
+  }
+
+  .university-heading h2 {
+    font-size: 28px;
+  }
+
+  .university-eyebrow {
+    font-size: 10px;
+  }
+
+  .university-region-filters {
+    gap: 8px;
+  }
+
+  .region-filter {
+    padding: 10px 15px;
+    font-size: 12px;
+  }
+
+  .university-country-filters {
+    gap: 7px;
+  }
+
+  .country-filter {
+    padding: 8px 12px;
+    font-size: 11px;
+  }
+
+  .university-slider-wrapper {
+    padding: 5px 5px 35px;
+  }
+
+  .university-slider-wrapper .swiper-button-next,
+  .university-slider-wrapper .swiper-button-prev {
+    width: 34px;
+    height: 34px;
+  }
+
+  .university-slider-wrapper .swiper-button-next::after,
+  .university-slider-wrapper .swiper-button-prev::after {
+    font-size: 12px;
+  }
+
+  .university-card {
+    min-height: 360px;
+  }
+
+  .university-image-wrapper {
+    height: 185px;
+  }
+
+  .university-card-content {
+    padding: 17px;
+  }
+
+  .university-card-content h3 {
+    font-size: 16px;
+  }
+
+  .university-disclaimer {
+    padding: 14px;
   }
 }

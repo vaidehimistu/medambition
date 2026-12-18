@@ -1,79 +1,184 @@
-import React, { useEffect } from "react";
+
+import React from "react";
+import { Link } from "react-router-dom";
+import {
+  FaGlobeAsia,
+  FaUserGraduate,
+  FaHandsHelping,
+  FaCheckCircle,
+  FaArrowRight,
+  FaUniversity,
+} from "react-icons/fa";
 import "./MissionVisionSection.css";
-import { FaGlobe, FaUserGraduate, FaHandsHelping } from "react-icons/fa";
-import AOS from "aos";
-import "aos/dist/aos.css";
 
 function MissionVisionSection() {
-  useEffect(() => {
-    AOS.init({ duration: 1000, once: true });
-  }, []);
+  const features = [
+    {
+      icon: <FaUserGraduate />,
+      number: "01",
+      title: "Personalised Student Guidance",
+      description:
+        "Every student's goals, academic background and preferences are different. We help students and parents explore suitable medical education options.",
+    },
+    {
+      icon: <FaGlobeAsia />,
+      number: "02",
+      title: "Opportunities in India & Abroad",
+      description:
+        "Explore medical education pathways in India and international destinations, with guidance to understand available choices and requirements.",
+    },
+    {
+      icon: <FaHandsHelping />,
+      number: "03",
+      title: "Admission Journey Support",
+      description:
+        "Get guidance through important admission stages, including applications, documentation and understanding the next steps.",
+    },
+  ];
+
+  const benefits = [
+    "Understand medical admission pathways in India and abroad",
+    "Explore colleges and universities based on your preferences",
+    "Understand eligibility and admission requirements",
+    "Get guidance on application and documentation processes",
+  ];
 
   return (
-    <section className="med-section">
-      <div className="med-container">
-        <h2 className="med-heading" data-aos="fade-up">
-          Top Overseas Medical Education Consultants in Bangalore
-        </h2>
-        <p className="med-intro" data-aos="fade-up" data-aos-delay="150">
-          <strong>MedAmbition</strong> is your trusted gateway to pursue MBBS
-          and medical education across globally recognized universities. We
-          specialize in guiding students through every step — from counselling
-          and admission to visa and travel assistance — ensuring a stress-free
-          journey toward your dream medical career abroad.
-        </p>
+    <section className="mission-section">
+      <div className="mission-container">
 
-        <div className="med-grid">
-          <div className="med-card" data-aos="zoom-in-up">
-            <FaUserGraduate className="med-icon" />
-            <h3>Why Choose MedAmbition?</h3>
-            <p>
-              With over a decade of excellence, we have guided hundreds of
-              medical aspirants to universities in{" "}
-              <strong>Russia, Philippines, Bangladesh, Germany, and the USA</strong>.
-              Our transparent process, expert mentoring, and partnerships with
-              MCI/NMC-approved universities make us one of Bangalore’s most
-              reliable consultants.
-            </p>
-          </div>
+        {/* INTRODUCTION */}
+        <div className="mission-intro">
+          <span className="mission-eyebrow">
+            ABOUT MEDAMBITION
+          </span>
 
-          <div className="med-card" data-aos="zoom-in-up" data-aos-delay="200">
-            <FaGlobe className="med-icon" />
-            <h3>Global Opportunities</h3>
-            <p>
-              Pursue <strong>MBBS Abroad</strong> with world-class education,
-              affordable fees, and global exposure. We partner with top
-              universities in <strong>India, Russia, Italy, Georgia, Belarus, Ukraine, Philippines, and the USA</strong>,
-              helping you earn a globally recognized medical degree.
-            </p>
-          </div>
+          <h2>
+            Helping You Take the
+            <span> Next Step Towards a Medical Career</span>
+          </h2>
 
-          <div className="med-card" data-aos="zoom-in-up" data-aos-delay="400">
-            <FaHandsHelping className="med-icon" />
-            <h3>Our Mission</h3>
-            <p>
-              To empower every medical aspirant with genuine guidance and
-              personalized mentorship. Our mission is to make overseas medical
-              education accessible, transparent, and affordable — turning your
-              dream of becoming a doctor into a global reality.
-            </p>
-          </div>
-        </div>
-
-        <div className="med-bottom" data-aos="fade-up" data-aos-delay="300">
-          <h3>Is It Good to Study MBBS Abroad?</h3>
-          <ul>
-            <li>✅ Affordable tuition and living costs compared to India</li>
-            <li>✅ Global recognition and exposure to modern medical systems</li>
-            <li>✅ English-medium universities approved by MCI/NMC</li>
-            <li>✅ Clinical internships with top international hospitals</li>
-          </ul>
           <p>
-            After completing your MBBS, clear the <strong>FMGE / NExT</strong>{" "}
-            exam and begin your medical career in India or abroad — guided by
-            <strong> MedAmbition</strong>, your trusted overseas education partner.
+            MedAmbition helps students and parents explore medical
+            education opportunities in India and abroad. We provide
+            personalised guidance to help you understand your options,
+            make informed decisions and navigate the admission journey
+            with greater confidence.
           </p>
         </div>
+
+        {/* FEATURE CARDS */}
+        <div className="mission-grid">
+          {features.map((feature) => (
+            <article className="mission-card" key={feature.number}>
+              <div className="mission-card-top">
+                <div className="mission-icon">
+                  {feature.icon}
+                </div>
+                <span className="mission-number">
+                  {feature.number}
+                </span>
+              </div>
+
+              <h3>{feature.title}</h3>
+
+              <p>{feature.description}</p>
+
+              <div className="mission-card-line"></div>
+            </article>
+          ))}
+        </div>
+
+        {/* GUIDANCE PANEL */}
+        <div className="mission-guidance">
+          <div className="mission-guidance-content">
+            <span className="mission-eyebrow">
+              MAKE AN INFORMED CHOICE
+            </span>
+
+            <h2>
+              Exploring MBBS Abroad?
+              <span> Know What Matters.</span>
+            </h2>
+
+            <p>
+              Studying medicine abroad can be an option for some
+              students. Before choosing a university, it is important
+              to understand the eligibility criteria, course structure,
+              total costs and applicable licensing requirements.
+            </p>
+
+            <ul className="mission-benefits-list">
+              {benefits.map((benefit, index) => (
+                <li key={index}>
+                  <FaCheckCircle />
+                  <span>{benefit}</span>
+                </li>
+              ))}
+            </ul>
+
+            <Link to="/contact" className="mission-contact-link">
+              Talk to Our Counselling Team
+              <FaArrowRight />
+            </Link>
+          </div>
+
+          <div className="mission-guidance-visual">
+            <div className="mission-visual-circle mission-circle-one"></div>
+            <div className="mission-visual-circle mission-circle-two"></div>
+
+            <div className="mission-visual-content">
+              <FaUniversity className="mission-university-icon" />
+
+              <span>YOUR FUTURE IN MEDICINE</span>
+
+              <h3>
+                Explore.
+                <br />
+                Understand.
+                <br />
+                Decide.
+              </h3>
+
+              <p>
+                The right guidance starts with the right information.
+              </p>
+            </div>
+
+            <div className="mission-floating-label">
+              <FaCheckCircle />
+              <div>
+                <strong>Student-focused</strong>
+                <span>Guidance at every step</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        {/* MISSION */}
+        <div className="mission-statement">
+          <div className="mission-statement-icon">
+            <FaHandsHelping />
+          </div>
+
+          <div>
+            <span className="mission-eyebrow">
+              OUR MISSION
+            </span>
+
+            <h3>
+              Making Medical Education Choices Clearer and More Accessible
+            </h3>
+
+            <p>
+              Our mission is to help aspiring medical students and
+              their families make informed education decisions through
+              transparent information, personalised guidance and
+              continued support throughout the admission journey.
+            </p>
+          </div>
+        </div>
+
       </div>
     </section>
   );

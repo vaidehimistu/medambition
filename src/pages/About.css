@@ -1,0 +1,592 @@
+
+/* =====================================
+   MEDAMBITION ABOUT PAGE
+===================================== */
+
+.about-page {
+  width: 100%;
+  overflow: hidden;
+  background: #ffffff;
+  color: #263b52;
+}
+
+.about-container {
+  width: min(1160px, 90%);
+  margin: 0 auto;
+}
+
+.about-eyebrow {
+  display: inline-block;
+  color: #1478ad;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2.5px;
+  margin-bottom: 15px;
+}
+
+/* PAGE INTRO */
+
+.about-top {
+  background: #f2f7fc;
+  padding: 55px 0 38px;
+  text-align: center;
+}
+
+.about-top h1 {
+  max-width: 950px;
+  margin: 0 auto 16px;
+  color: #103456;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(36px, 4.5vw, 55px);
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.about-top h1 span {
+  color: #1478ad;
+}
+
+.about-top p {
+  max-width: 760px;
+  margin: 0 auto;
+  color: #53677c;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.about-breadcrumb {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 22px;
+  color: #718398;
+  font-size: 13px;
+}
+
+.about-breadcrumb a {
+  color: #1478ad;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* BRAND STORY */
+
+.about-story {
+  padding: 55px 0;
+  background: #ffffff;
+}
+
+.about-story-grid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 65px;
+  align-items: start;
+}
+
+.about-story-heading h2 {
+  margin: 0;
+  color: #103456;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(30px, 3.4vw, 43px);
+  line-height: 1.25;
+}
+
+.about-story-heading h2 span {
+  color: #1478ad;
+}
+
+.about-story-content p {
+  margin: 0 0 15px;
+  color: #53677c;
+  font-size: 15px;
+  line-height: 1.85;
+}
+
+.about-story-content p:last-child {
+  margin-bottom: 0;
+}
+
+/* OUR BELIEF */
+
+.about-belief {
+  width: 100%;
+  padding: 65px 0;
+  background: #103456;
+  text-align: center;
+}
+
+.about-belief-content {
+  max-width: 1250px;
+}
+
+.about-belief-label {
+  display: inline-block;
+  color: #ffc857;
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  margin-bottom: 25px;
+}
+
+.about-belief h2 {
+  max-width: 1200px;
+  margin: 0 auto 22px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(36px, 5vw, 64px);
+  font-weight: 500;
+  line-height: 1.25;
+  background: linear-gradient(
+    90deg,
+    #ffffff 0%,
+    #dbeafe 50%,
+    #5eead4 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  opacity: 1;
+}
+
+.about-belief p {
+  max-width: 950px;
+  margin: 0 auto;
+  color: #ffffff;
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+/* SHARED SECTION HEADING */
+
+.about-section-heading {
+  max-width: 750px;
+  margin: 0 auto 32px;
+  text-align: center;
+}
+
+.about-section-heading h2 {
+  margin: 0 0 12px;
+  color: #103456;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(29px, 3.4vw, 40px);
+  line-height: 1.25;
+}
+
+.about-section-heading p {
+  margin: 0;
+  color: #687b8e;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* PRINCIPLES */
+
+.about-principles {
+  padding: 55px 0;
+  background: #f5f8fc;
+}
+
+.about-principles-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.about-principle-card {
+  padding: 25px 20px;
+  background: #ffffff;
+  border: 1px solid #e5edf5;
+  border-radius: 12px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.about-principle-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(16, 52, 86, 0.08);
+}
+
+.about-card-number {
+  display: block;
+  margin-bottom: 17px;
+  color: #1596b5;
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.about-principle-card h3 {
+  margin: 0 0 10px;
+  color: #103456;
+  font-size: 18px;
+}
+
+.about-principle-card p {
+  margin: 0;
+  color: #687b8e;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* PROCESS */
+
+.about-process {
+  padding: 55px 0;
+  background: #ffffff;
+}
+
+.about-process-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+.about-process-card {
+  position: relative;
+  padding: 22px 20px;
+  border-left: 3px solid #1b91b4;
+  background: #f5f8fc;
+  border-radius: 0 10px 10px 0;
+}
+
+.about-process-number {
+  display: inline-block;
+  margin-bottom: 13px;
+  color: #1683ae;
+  font-size: 27px;
+  font-weight: 800;
+}
+
+.about-process-card h3 {
+  margin: 0 0 10px;
+  color: #103456;
+  font-size: 17px;
+}
+
+.about-process-card p {
+  margin: 0;
+  color: #687b8e;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* INDIA AND ABROAD */
+
+.about-perspective {
+  padding: 55px 0;
+  background: #f5f8fc;
+}
+
+.about-perspective-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+}
+
+.about-perspective-card {
+  padding: 35px;
+  border-radius: 14px;
+}
+
+.about-india {
+  background: #ffffff;
+  border: 1px solid #e1eaf3;
+}
+
+.about-abroad {
+  background: #103456;
+}
+
+.about-perspective-card h2 {
+  margin: 0 0 15px;
+  color: #103456;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 29px;
+  line-height: 1.3;
+}
+
+.about-abroad h2 {
+  color: #ffffff;
+}
+
+.about-perspective-card p {
+  margin: 0 0 20px;
+  color: #687b8e;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.about-abroad p {
+  color: #d4e2ee;
+}
+
+.about-text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: #1478ad;
+  font-size: 14px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.about-abroad .about-text-link {
+  color: #62d6d0;
+}
+
+.about-text-link span {
+  font-size: 20px;
+  transition: transform 0.2s ease;
+}
+
+.about-text-link:hover span {
+  transform: translateX(5px);
+}
+
+/* MISSION AND VISION */
+
+.about-purpose {
+  padding: 55px 0;
+  background: #ffffff;
+}
+
+.about-purpose-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+}
+
+.about-purpose-card {
+  padding: 32px;
+  background: #f2f7fc;
+  border-radius: 14px;
+}
+
+.about-purpose-card h2 {
+  margin: 0 0 15px;
+  color: #103456;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 29px;
+  line-height: 1.3;
+}
+
+.about-purpose-card p {
+  margin: 0;
+  color: #64788c;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.about-vision {
+  background: #103456;
+}
+
+.about-vision h2 {
+  background: linear-gradient(
+    90deg,
+    #f40505, #0056b3, #00bfa6
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.about-vision p {
+  color: #d4e2ee;
+}
+
+/* CONTACT CTA */
+
+.about-cta {
+  padding: 38px 0;
+  background: #eaf3fa;
+}
+
+.about-cta-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.about-cta-content > div {
+  max-width: 730px;
+}
+
+.about-cta-content h2 {
+  margin: 0 0 10px;
+  color: #103456;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(25px, 3vw, 34px);
+  line-height: 1.3;
+}
+
+.about-cta-content p {
+  margin: 0;
+  color: #60758a;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.about-cta-button {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 14px 23px;
+  color: #ffffff;
+  background: #126da2;
+  border-radius: 7px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 700;
+  transition: background 0.2s ease;
+}
+
+.about-cta-button:hover {
+  background: #0b527e;
+}
+
+.about-cta-button span {
+  font-size: 20px;
+}
+
+/* DISCLAIMER */
+
+.about-disclaimer {
+  padding: 17px 0;
+  background: #f7f9fc;
+  border-top: 1px solid #e7edf3;
+}
+
+.about-disclaimer p {
+  margin: 0;
+  color: #758598;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.about-disclaimer strong {
+  color: #52677c;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+  .about-story-grid {
+    gap: 35px;
+  }
+
+  .about-principles-grid,
+  .about-process-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .about-cta-content {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+  .about-container {
+    width: 90%;
+  }
+
+  .about-top {
+    padding: 38px 0 28px;
+  }
+
+  .about-top h1 {
+    font-size: 34px;
+  }
+
+  .about-top p {
+    font-size: 14px;
+  }
+
+  .about-story,
+  .about-principles,
+  .about-process,
+  .about-perspective,
+  .about-purpose {
+    padding: 38px 0;
+  }
+
+  .about-story-grid,
+  .about-perspective-grid,
+  .about-purpose-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .about-story-heading h2 {
+    font-size: 32px;
+  }
+
+  .about-story-content p {
+    font-size: 14px;
+  }
+
+  .about-belief {
+    padding: 48px 0;
+  }
+
+  .about-belief-label {
+    font-size: 12px;
+    margin-bottom: 20px;
+  }
+
+  .about-belief h2 {
+    font-size: 32px;
+    line-height: 1.3;
+  }
+
+  .about-belief p {
+    font-size: 15px;
+  }
+
+  .about-section-heading {
+    margin-bottom: 24px;
+  }
+
+  .about-section-heading h2 {
+    font-size: 30px;
+  }
+
+  .about-principles-grid,
+  .about-process-grid {
+    grid-template-columns: 1fr;
+    gap: 13px;
+  }
+
+  .about-principle-card {
+    padding: 20px;
+  }
+
+  .about-perspective-card,
+  .about-purpose-card {
+    padding: 25px;
+  }
+
+  .about-perspective-card h2,
+  .about-purpose-card h2 {
+    font-size: 25px;
+  }
+
+  .about-cta {
+    padding: 32px 0;
+  }
+
+  .about-cta-content {
+    gap: 20px;
+  }
+
+  .about-cta-content h2 {
+    font-size: 27px;
+  }
+
+  .about-cta-button {
+    width: 100%;
+  }
+}

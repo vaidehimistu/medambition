@@ -1,804 +1,534 @@
-.mv-section {
-  padding: 5rem 6%;
-  background: linear-gradient(180deg, #eef4ff 0%, #ffffff 100%);
-  text-align: center;
-  position: relative;
-  overflow: hidden;
-}
 
-/* Soft animated background effect */
-.mv-section::before {
-  content: "";
-  position: absolute;
-  top: -50%;
-  left: -50%;
-  width: 200%;
-  height: 200%;
-  background: radial-gradient(circle at center, rgba(0, 115, 230, 0.07), transparent 70%);
-  animation: floatBg 10s infinite linear;
-  z-index: 0;
-}
+/* =========================================
+   MEDAMBITION - MODERN MISSION SECTION
+========================================= */
 
-@keyframes floatBg {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
-}
-
-.mv-heading {
-  font-size: 2.6rem;
-  margin-bottom: 3rem;
-  color: #012e61;
-  font-weight: 700;
-  position: relative;
-  z-index: 1;
-}
-
-.mv-split {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 2rem;
-  position: relative;
-  z-index: 1;
-}
-
-.mv-box {
+.mission-section {
+  width: 100%;
+  padding: 85px 5%;
   background: #ffffff;
-  border-radius: 14px;
-  padding: 2.2rem;
+  font-family: Arial, Helvetica, sans-serif;
+  overflow: hidden;
+}
+
+.mission-container {
   width: 100%;
-  max-width: 500px;
-  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.07);
-  transition: transform 0.4s ease, box-shadow 0.4s ease, background 0.4s ease;
-  text-align: left;
-  position: relative;
-  overflow: hidden;
+  max-width: 1250px;
+  margin: 0 auto;
 }
 
-/* Floating animation on load */
-@keyframes floatUp {
-  0% {
-    opacity: 0;
-    transform: translateY(40px);
-  }
-  100% {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
+/* =========================================
+   INTRODUCTION
+========================================= */
 
-.mv-box {
-  animation: floatUp 1s ease both;
-}
-
-/* Hover glow and tilt */
-.mv-box:hover {
-  transform: translateY(-8px) scale(1.02);
-  box-shadow: 0 10px 35px rgba(0, 115, 230, 0.18);
-}
-
-/* Icon styling */
-.mv-icon {
-  font-size: 2.5rem;
-  margin-bottom: 1rem;
-  transition: transform 0.4s ease, color 0.4s ease;
-}
-
-.mv-box:hover .mv-icon {
-  transform: scale(1.1);
-}
-
-/* Mission styles */
-.mission {
-  background: linear-gradient(135deg, #e6f0ff 0%, #ffffff 100%);
-  color: #012e61;
-}
-.mission .mv-icon {
-  color: #0056b3;
-}
-
-/* Vision styles */
-.vision {
-  background: linear-gradient(135deg, #e0f7f4 0%, #ffffff 100%);
-  color: #004d47;
-}
-.vision .mv-icon {
-  color: #00736e;
-}
-
-.mv-box h3 {
-  font-size: 1.6rem;
-  color: inherit;
-  margin-bottom: 0.75rem;
-  font-weight: 600;
-}
-
-.mv-box p {
-  font-size: 1.05rem;
-  color: #333;
-  line-height: 1.75;
-}
-
-/* Responsive adjustments */
-@media (max-width: 768px) {
-  .mv-section {
-    padding: 3rem 1.5rem;
-  }
-
-  .mv-split {
-    flex-direction: column;
-    align-items: center;
-  }
-
-  .mv-box {
-    max-width: 100%;
-    text-align: center;
-  }
-
-  .mv-box .mv-icon {
-    margin: 0 auto 1rem;
-  }
-
-  .mv-box h3,
-  .mv-box p {
-    text-align: center;
-  }
-}
-/* Background */
-.med-section {
-  position: relative;
-  padding: 6rem 8%;
-  text-align: center;
-  overflow: hidden;
-  color: #012e61;
-  background: linear-gradient(180deg, #f9fcff 0%, #ffffff 100%);
-}
-
-/* Animated gradient backdrop */
-.med-bg {
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(120deg, #cde9ff, #e2fff5, #f6faff);
-  background-size: 300% 300%;
-  animation: gradientShift 8s ease infinite;
-  z-index: 0;
-  opacity: 0.4;
-}
-@keyframes gradientShift {
-  0% { background-position: 0% 50%; }
-  50% { background-position: 100% 50%; }
-  100% { background-position: 0% 50%; }
-}
-
-/* Title and intro */
-.med-heading {
-  font-size: 2.7rem;
-  font-weight: 800;
-  margin-bottom: 1.2rem;
-  z-index: 1;
-  position: relative;
-  color: #003366;
-  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
-}
-
-.med-intro {
-  font-size: 1.1rem;
-  color: #333;
-  line-height: 1.8;
+.mission-intro {
   max-width: 850px;
-  margin: 0 auto 4rem;
-  z-index: 1;
-  position: relative;
+  margin: 0 auto 55px;
+  text-align: center;
 }
 
-/* Grid Cards */
-.med-grid {
+.mission-eyebrow {
+  display: inline-block;
+  margin-bottom: 16px;
+  color: #1673b5;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.mission-intro h2 {
+  margin: 0 auto 20px;
+  color: #12345d;
+  font-size: clamp(30px, 4vw, 43px);
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+.mission-intro h2 span {
+  color: #1673b5;
+}
+
+.mission-intro > p {
+  max-width: 760px;
+  margin: 0 auto;
+  color: #5f7085;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+/* =========================================
+   FEATURE CARDS
+========================================= */
+
+.mission-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  margin-bottom: 85px;
+}
+
+.mission-card {
+  position: relative;
   display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 2rem;
-  position: relative;
-  z-index: 1;
-}
-
-.med-card {
-  background: rgba(255, 255, 255, 0.95);
-  backdrop-filter: blur(8px);
-  border-radius: 18px;
-  padding: 2.5rem;
-  width: 100%;
-  max-width: 430px;
-  text-align: left;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
-  transition: all 0.4s ease;
-  position: relative;
+  flex-direction: column;
+  min-height: 285px;
+  padding: 30px 27px;
   overflow: hidden;
+  border: 1px solid #e5edf5;
+  border-radius: 16px;
+  background: #ffffff;
+  box-shadow: 0 8px 28px rgba(20, 56, 94, 0.055);
+  transition: all 0.3s ease;
 }
 
-/* Card hover glow */
-.med-card::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: radial-gradient(circle at top left, #00bfa6 0%, transparent 70%);
-  opacity: 0;
-  transition: opacity 0.4s;
-}
-.med-card:hover::before {
-  opacity: 0.25;
+.mission-card:hover {
+  transform: translateY(-7px);
+  border-color: #b9d9f3;
+  box-shadow: 0 18px 38px rgba(20, 56, 94, 0.12);
 }
 
-.med-card:hover {
-  transform: translateY(-10px) scale(1.02);
-  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
-}
-
-/* Icons */
-.med-icon {
-  font-size: 2.8rem;
-  margin-bottom: 1rem;
-  color: #0096c7;
-  transition: transform 0.4s ease, color 0.4s ease;
-}
-.med-card:hover .med-icon {
-  transform: rotate(10deg) scale(1.2);
-  color: #00bfa6;
-}
-
-/* Titles and text */
-.med-card h3 {
-  font-size: 1.5rem;
-  margin-bottom: 1rem;
-  color: #012e61;
-}
-
-.med-card p {
-  font-size: 1rem;
-  color: #444;
-  line-height: 1.7;
-}
-
-/* Bottom Section */
-.med-bottom {
-  background: linear-gradient(135deg, #f0faff, #fafff7);
-  margin-top: 4rem;
-  padding: 2.5rem;
-  border-radius: 18px;
-  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.05);
-  z-index: 1;
-  position: relative;
-  transition: transform 0.4s;
-}
-
-.med-bottom:hover {
-  transform: scale(1.02);
-}
-
-.med-bottom h3 {
-  color: #01336a;
-  margin-bottom: 1rem;
-  font-size: 1.8rem;
-}
-
-.med-bottom ul {
-  list-style: none;
-  padding: 0;
-  margin: 1rem 0;
-}
-
-.med-bottom li {
-  color: #333;
-  margin-bottom: 0.6rem;
-  font-size: 1.05rem;
+.mission-card-top {
   display: flex;
   align-items: center;
-  gap: 0.5rem;
+  justify-content: space-between;
+  margin-bottom: 25px;
 }
 
-.med-bottom p {
-  font-size: 1.05rem;
-  line-height: 1.8;
-  color: #333;
-}
-
-/* Responsive */
-@media (max-width: 768px) {
-  .med-grid {
-    flex-direction: column;
-    align-items: center;
-  }
-
-  .med-card {
-    max-width: 95%;
-    text-align: center;
-  }
-
-  .med-card h3 {
-    text-align: center;
-  }
-
-  .med-intro {
-    font-size: 1rem;
-  }
-}
-
-/* ===============================
-   GLOBAL STYLES (SHARED LOOK)
-================================= */
-:root {
-  --primary-color: #012e61;
-  --secondary-color: #0056b3;
-  --accent-color: #00bfa6;
-  --light-bg: #f9fcff;
-  --gradient-bg: linear-gradient(180deg, #eef4ff 0%, #ffffff 100%);
-  --radius: 18px;
-  --shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
-  --font-heading: "Poppins", sans-serif;
-  --font-body: "Inter", sans-serif;
-}
-
-/* Reset */
-section {
-  font-family: var(--font-body);
-  color: #333;
-  position: relative;
-  overflow: hidden;
-}
-
-/* Fade-in animation */
-@keyframes fadeUp {
-  from {
-    opacity: 0;
-    transform: translateY(40px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-/* ===============================
-   MISSION & VISION SECTION
-================================= */
-.mv-section {
-  padding: 5rem 6%;
-  background: var(--gradient-bg);
-  text-align: center;
-}
-
-.mv-section::before {
-  content: "";
-  position: absolute;
-  top: -50%;
-  left: -50%;
-  width: 200%;
-  height: 200%;
-  background: radial-gradient(circle at center, rgba(0, 115, 230, 0.07), transparent 70%);
-  animation: floatBg 10s infinite linear;
-  z-index: 0;
-}
-@keyframes floatBg {
-  from { transform: rotate(0deg); }
-  to { transform: rotate(360deg); }
-}
-
-.mv-heading {
-  font-size: 2.6rem;
-  font-weight: 800;
-  color: var(--primary-color);
-  margin-bottom: 3rem;
-  z-index: 1;
-  position: relative;
-}
-
-.mv-split {
+.mission-icon {
   display: flex;
-  flex-wrap: wrap;
+  align-items: center;
   justify-content: center;
-  gap: 2rem;
-  z-index: 1;
+  width: 58px;
+  height: 58px;
+  border-radius: 14px;
+  background: #eaf4fd;
+  color: #1673b5;
+  font-size: 25px;
+  transition: all 0.3s ease;
 }
 
-.mv-box {
-  background: #ffffff;
-  border-radius: var(--radius);
-  padding: 2.2rem;
-  width: 100%;
-  max-width: 460px;
-  box-shadow: var(--shadow);
-  text-align: left;
-  transition: all 0.4s ease;
-  position: relative;
-  animation: fadeUp 1s ease both;
+.mission-card:hover .mission-icon {
+  background: #1673b5;
+  color: #ffffff;
 }
 
-.mv-box:hover {
-  transform: translateY(-8px) scale(1.02);
-  box-shadow: 0 10px 35px rgba(0, 115, 230, 0.18);
-}
-
-.mv-icon {
-  font-size: 2.5rem;
-  margin-bottom: 1rem;
-  color: var(--secondary-color);
-  transition: transform 0.4s ease, color 0.4s ease;
-}
-
-.mv-box:hover .mv-icon {
-  transform: scale(1.1);
-  color: var(--accent-color);
-}
-
-.mv-box h3 {
-  font-size: 1.6rem;
-  font-weight: 600;
-  color: var(--primary-color);
-  margin-bottom: 0.75rem;
-}
-
-.mv-box p {
-  font-size: 1.05rem;
-  color: #333;
-  line-height: 1.75;
-}
-
-.mission {
-  background: linear-gradient(135deg, #e6f0ff 0%, #ffffff 100%);
-}
-.vision {
-  background: linear-gradient(135deg, #e0f7f4 0%, #ffffff 100%);
-}
-
-/* ===============================
-   MEDICAL EDUCATION SECTION
-================================= */
-.med-section {
-  padding: 6rem 8%;
-  text-align: center;
-  background: var(--light-bg);
-  position: relative;
-}
-
-.med-bg {
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(120deg, #cde9ff, #e2fff5, #f6faff);
-  background-size: 300% 300%;
-  animation: gradientShift 10s ease infinite;
-  opacity: 0.4;
-  z-index: 0;
-}
-@keyframes gradientShift {
-  0% { background-position: 0% 50%; }
-  50% { background-position: 100% 50%; }
-  100% { background-position: 0% 50%; }
-}
-
-.med-heading {
-  font-size: 2.7rem;
+.mission-number {
+  color: #dce8f3;
+  font-size: 35px;
   font-weight: 800;
-  color: var(--primary-color);
-  margin-bottom: 1.2rem;
-  z-index: 1;
-  position: relative;
 }
 
-.med-intro {
-  font-size: 1.1rem;
-  color: #333;
-  line-height: 1.8;
-  max-width: 850px;
-  margin: 0 auto 4rem;
-  z-index: 1;
-  position: relative;
+.mission-card h3 {
+  margin: 0 0 13px;
+  color: #15385f;
+  font-size: 20px;
+  font-weight: 750;
+  line-height: 1.4;
 }
 
-.med-grid {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 2rem;
-  z-index: 1;
+.mission-card p {
+  margin: 0;
+  color: #68788b;
+  font-size: 14px;
+  line-height: 1.85;
 }
 
-.med-card {
-  background: #ffffff;
-  border-radius: var(--radius);
-  padding: 2.5rem;
-  width: 100%;
-  max-width: 430px;
-  text-align: left;
-  box-shadow: var(--shadow);
-  transition: all 0.4s ease;
-  position: relative;
-  animation: fadeUp 1s ease both;
+.mission-card-line {
+  width: 45px;
+  height: 3px;
+  margin-top: auto;
+  padding-top: 0;
+  background: #1673b5;
+  border-radius: 5px;
+  transition: width 0.3s ease;
 }
 
-.med-card:hover {
-  transform: translateY(-10px) scale(1.02);
-  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+.mission-card:hover .mission-card-line {
+  width: 85px;
 }
 
-.med-card::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: radial-gradient(circle at top left, var(--accent-color) 0%, transparent 70%);
-  opacity: 0;
-  transition: opacity 0.4s;
-}
-.med-card:hover::before {
-  opacity: 0.25;
-}
+/* =========================================
+   GUIDANCE PANEL
+========================================= */
 
-.med-icon {
-  font-size: 2.8rem;
-  margin-bottom: 1rem;
-  color: var(--secondary-color);
-  transition: transform 0.4s ease, color 0.4s ease;
-}
-.med-card:hover .med-icon {
-  transform: rotate(10deg) scale(1.2);
-  color: var(--accent-color);
-}
-
-.med-card h3 {
-  font-size: 1.5rem;
-  color: var(--primary-color);
-  margin-bottom: 1rem;
-}
-
-.med-card p {
-  font-size: 1rem;
-  color: #444;
-  line-height: 1.7;
-}
-
-/* Bottom box */
-.med-bottom {
-  background: linear-gradient(135deg, #f0faff, #fafff7);
-  margin-top: 4rem;
-  padding: 2.5rem;
-  border-radius: var(--radius);
-  box-shadow: var(--shadow);
-  transition: transform 0.4s ease;
-}
-.med-bottom:hover {
-  transform: scale(1.02);
-}
-
-.med-bottom h3 {
-  color: var(--primary-color);
-  margin-bottom: 1rem;
-  font-size: 1.8rem;
-}
-.med-bottom p,
-.med-bottom li {
-  font-size: 1.05rem;
-  color: #333;
-  line-height: 1.8;
-}
-
-/* ===============================
-   RESPONSIVE DESIGN
-================================= */
-@media (max-width: 768px) {
-  .mv-split,
-  .med-grid {
-    flex-direction: column;
-    align-items: center;
-  }
-
-  .mv-box,
-  .med-card {
-    max-width: 95%;
-    text-align: center;
-  }
-
-  .mv-box h3,
-  .mv-box p,
-  .med-card h3,
-  .med-card p {
-    text-align: center;
-  }
-
-  .mv-icon,
-  .med-icon {
-    margin: 0 auto 1rem;
-  }
-
-  .mv-heading,
-  .med-heading {
-    font-size: 2rem;
-  }
-
-  .med-intro {
-    font-size: 1rem;
-  }
-}
-@media (max-width: 768px) {
-  /* Section padding */
-  .mv-section,
-  .med-section {
-    padding: 3rem 1.5rem;
-  }
-
-  /* Flex stacking */
-  .mv-split,
-  .med-grid {
-    flex-direction: column;
-    align-items: center;
-    gap: 1.5rem;
-  }
-
-  /* Card adjustments */
-  .mv-box,
-  .med-card {
-    width: 100%;
-    max-width: 100%;
-    text-align: center;
-    padding: 1.8rem;
-    box-sizing: border-box;
-    margin: 0 auto;
-    z-index: 1;
-    position: relative;
-  }
-
-  /* Text alignment */
-  .mv-box h3,
-  .mv-box p,
-  .med-card h3,
-  .med-card p {
-    text-align: center;
-  }
-
-  /* Icons centered */
-  .mv-icon,
-  .med-icon {
-    margin: 0 auto 1rem;
-  }
-
-  /* Reduce font sizes for better fit */
-  .mv-heading,
-  .med-heading {
-    font-size: 1.9rem;
-    line-height: 1.3;
-  }
-
-
-
-  /* Bottom card section */
-  .med-bottom {
-    padding: 1.8rem;
-    margin-top: 2rem;
-    border-radius: 14px;
-  }
-}
-/* MissionVisionSection.css */
-
-/* Base section styling */
-.med-section {
-  padding: 4rem 6%;
-  background-color: #fff; /* dark background for contrast */
-  color: #fff;
-  text-align: center;
-}
-
-.med-heading {
-  font-size: 2.5rem;
-  margin-bottom: 1rem;
-  color: #ffd633;
-}
-
-.med-intro {
-  font-size: 1.1rem;
-  max-width: 800px;
-  margin: 0 auto 3rem auto;
-  line-height: 1.7;
-  color: #000;
-}
-
-.med-grid {
+.mission-guidance {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-  gap: 2rem;
-  justify-items: center;
+  grid-template-columns: 1.15fr 0.85fr;
+  align-items: center;
+  gap: 55px;
+  padding: 55px;
+  border-radius: 22px;
+  background: #f3f8fd;
+  margin-bottom: 65px;
 }
 
-.med-card {
-  position: relative;
-  background-color: #1a1a1a;
-  border-radius: 12px;
-  padding: 2rem 1.5rem;
-  overflow: hidden;
-  min-height: 260px;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-  z-index: 1;
+.mission-guidance-content h2 {
+  margin: 0 0 18px;
+  color: #12345d;
+  font-size: clamp(28px, 3vw, 36px);
+  font-weight: 800;
+  line-height: 1.3;
 }
 
-/* Rainbow moving border using pseudo-element */
-.med-card::before {
-  content: '';
-  position: absolute;
-  top: -5px;
-  left: -5px;
-  right: -5px;
-  bottom: -5px;
-  border-radius: 16px;
-  background: linear-gradient(90deg, blue, red, blue, red, blue);
-  background-size: 300% 300%;
-  z-index: 0;
-  -webkit-mask: 
-    linear-gradient(#fff 0 0) content-box, 
-    linear-gradient(#fff 0 0);
-  -webkit-mask-composite: destination-out;
-  mask-composite: exclude;
-  animation: rainbowBorder 3s linear infinite;
+.mission-guidance-content h2 span {
+  color: #1673b5;
 }
 
-/* Make card content above the border */
-.med-card * {
-  position: relative;
-  z-index: 1;
+.mission-guidance-content > p {
+  margin: 0 0 25px;
+  color: #5f7085;
+  font-size: 15px;
+  line-height: 1.85;
 }
 
-/* Icon styling */
-.med-icon {
-  font-size: 2.5rem;
-  color: #ffd633;
-  margin-bottom: 0.8rem;
-}
+/* Benefits list */
 
-/* Titles and paragraphs */
-.med-card h3 {
-  font-size: 1.3rem;
-  color: #fff;
-  margin-bottom: 0.5rem;
-}
 
-.med-card p {
-  font-size: 0.95rem;
-  color: #ccc;
-  line-height: 1.5;
-}
-
-/* Bottom section */
-.med-bottom {
-  max-width: 800px;
-  margin: 3rem auto 0 auto;
-  text-align: left;
-  color: #ccc;
-}
-
-.med-bottom h3 {
-  color: #ffd633;
-  margin-bottom: 1rem;
-}
-
-.med-bottom ul {
-  list-style: none;
+.mission-benefits-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin: 0 0 30px;
   padding: 0;
-  margin-bottom: 1rem;
+  list-style: none !important;
 }
 
-.med-bottom ul li {
-  margin-bottom: 0.5rem;
+.mission-benefits-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 0;
+  list-style: none !important;
+  color: #334c68;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.6;
 }
 
-/* Rainbow border animation */
-@keyframes rainbowBorder {
-  0% { background-position: 0% 50%; }
-  50% { background-position: 100% 50%; }
-  100% { background-position: 0% 50%; }
+.mission-benefits-list li::before {
+  content: none !important;
+  display: none !important;
 }
 
-/* Hover effect */
-.med-card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 0 25px red;
+.mission-benefits-list li svg {
+  display: block;
+  flex-shrink: 0;
+  margin-top: 3px;
+  color: #159b70;
+  font-size: 17px;
+}
+
+
+/* Contact link */
+
+.mission-contact-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px 22px;
+  border-radius: 8px;
+  background: #145b98;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.mission-contact-link:hover {
+  background: #0d416f;
+  color: #ffffff;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 18px rgba(20, 91, 152, 0.2);
+}
+
+/* =========================================
+   GUIDANCE VISUAL
+========================================= */
+
+.mission-guidance-visual {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 400px;
+  border-radius: 20px;
+  overflow: hidden;
+  background: linear-gradient(135deg, #103365, #1676b9);
+}
+
+.mission-visual-circle {
+  position: absolute;
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  border-radius: 50%;
+}
+
+.mission-circle-one {
+  width: 320px;
+  height: 320px;
+}
+
+.mission-circle-two {
+  width: 230px;
+  height: 230px;
+}
+
+.mission-visual-content {
+  position: relative;
+  z-index: 1;
+  padding: 35px 25px;
+  text-align: center;
+  color: #ffffff;
+}
+
+.mission-university-icon {
+  margin-bottom: 20px;
+  color: #ffda72;
+  font-size: 48px;
+}
+
+.mission-visual-content > span {
+  display: block;
+  margin-bottom: 15px;
+  color: #c8e5ff;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.mission-visual-content h3 {
+  margin: 0 0 15px;
+  color: #ffffff;
+  font-size: 34px;
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+.mission-visual-content p {
+  max-width: 260px;
+  margin: auto;
+  color: #e0efff;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* Floating information card */
+
+.mission-floating-label {
+  position: absolute;
+  right: 15px;
+  bottom: 20px;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 14px 17px;
+  border: 1px solid #e7edf4;
+  border-radius: 11px;
+  background: #ffffff;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.mission-floating-label > svg {
+  color: #159b70;
+  font-size: 23px;
+}
+
+.mission-floating-label div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.mission-floating-label strong {
+  color: #17375f;
+  font-size: 13px;
+}
+
+.mission-floating-label span {
+  color: #718198;
+  font-size: 11px;
+}
+
+/* =========================================
+   MISSION STATEMENT
+========================================= */
+
+.mission-statement {
+  display: flex;
+  align-items: flex-start;
+  gap: 25px;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 35px 40px;
+  border-left: 4px solid #1673b5;
+  border-radius: 0 14px 14px 0;
+  background: #f7faff;
+}
+
+.mission-statement-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 60px;
+  height: 60px;
+  border-radius: 14px;
+  background: #e5f2fd;
+  color: #1673b5;
+  font-size: 26px;
+}
+
+.mission-statement h3 {
+  margin: 0 0 12px;
+  color: #15385f;
+  font-size: 22px;
+  font-weight: 800;
+  line-height: 1.4;
+}
+
+.mission-statement p {
+  margin: 0;
+  color: #64758a;
+  font-size: 14px;
+  line-height: 1.85;
+}
+
+/* =========================================
+   TABLET RESPONSIVENESS
+========================================= */
+
+@media (max-width: 950px) {
+  .mission-section {
+    padding: 70px 5%;
+  }
+
+  .mission-grid {
+    gap: 18px;
+  }
+
+  .mission-card {
+    padding: 25px 22px;
+  }
+
+  .mission-guidance {
+    grid-template-columns: 1fr;
+    gap: 35px;
+    padding: 40px;
+  }
+
+  .mission-guidance-visual {
+    min-height: 360px;
+  }
+}
+
+/* =========================================
+   MOBILE RESPONSIVENESS
+========================================= */
+
+@media (max-width: 650px) {
+  .mission-section {
+    padding: 55px 5%;
+  }
+
+  .mission-intro {
+    margin-bottom: 35px;
+  }
+
+  .mission-intro h2 {
+    font-size: 29px;
+  }
+
+  .mission-intro > p {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .mission-grid {
+    grid-template-columns: 1fr;
+    gap: 17px;
+    margin-bottom: 55px;
+  }
+
+  .mission-card {
+    min-height: 0;
+    padding: 25px;
+  }
+
+  .mission-card h3 {
+    font-size: 19px;
+  }
+
+  .mission-card p {
+    font-size: 14px;
+  }
+
+  .mission-guidance {
+    gap: 30px;
+    padding: 28px 22px;
+    margin-bottom: 45px;
+    border-radius: 16px;
+  }
+
+  .mission-guidance-content h2 {
+    font-size: 27px;
+  }
+
+  .mission-guidance-content > p {
+    font-size: 14px;
+  }
+
+  .mission-benefits-list {
+    gap: 13px;
+  }
+
+  .mission-benefits-list li {
+    font-size: 13px;
+  }
+
+  .mission-contact-link {
+    width: 100%;
+    justify-content: center;
+    padding: 15px;
+    font-size: 13px;
+  }
+
+  .mission-guidance-visual {
+    min-height: 330px;
+  }
+
+  .mission-circle-one {
+    width: 270px;
+    height: 270px;
+  }
+
+  .mission-circle-two {
+    width: 190px;
+    height: 190px;
+  }
+
+  .mission-visual-content h3 {
+    font-size: 29px;
+  }
+
+  .mission-floating-label {
+    right: 10px;
+    bottom: 12px;
+    padding: 11px 13px;
+  }
+
+  .mission-statement {
+    flex-direction: column;
+    gap: 17px;
+    padding: 25px 22px;
+  }
+
+  .mission-statement h3 {
+    font-size: 20px;
+  }
+
+  .mission-statement p {
+    font-size: 13px;
+  }
 }
 
