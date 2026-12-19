@@ -4,7 +4,7 @@ import './Footer.css';
 function Footer() {
   return (
     <footer className="site-footer">
-      <p>© {new Date().getFullYear()} MedAmbition OverSeas. All rights reserved.</p>
+      <p>© {new Date().getFullYear()} MedAmbition India/OverSeas. All rights reserved.</p>
     </footer>
   );
 }
