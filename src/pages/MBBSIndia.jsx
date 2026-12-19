@@ -1,5 +1,6 @@
 
 import React from "react";
+import { Link } from "react-router-dom";
 import {
   GraduationCap,
   Target,
@@ -92,10 +93,10 @@ function MbbsIndia() {
           </p>
 
           <div className="mic-hero-buttons">
-            <a href="/contact" className="mic-btn mic-btn-primary">
+            <Link to="/contact" className="mic-btn mic-btn-primary">
               Get Free Initial Counselling
               <ArrowRight size={19} />
-            </a>
+            </Link>
 
             <a href={whatsappLink} target="_blank"
               rel="noopener noreferrer"
@@ -148,9 +149,9 @@ function MbbsIndia() {
                 <span>{item}</span>
               </div>
             ))}
-            <a href="/contact" className="mic-text-link">
+            <Link to="/contact"  className="mic-text-link">
               Let's discuss your options <ArrowRight size={17} />
-            </a>
+            </Link>
           </div>
         </div>
       </section>
@@ -305,9 +306,9 @@ function MbbsIndia() {
           </p>
 
           <div className="mic-final-buttons">
-            <a href="/contact" className="mic-btn mic-btn-light">
+            <Link to="/contact" className="mic-btn mic-btn-light">
               Request Counselling <ArrowRight size={19} />
-            </a>
+            </Link>
 
             <a href="tel:+919742809502" className="mic-btn mic-btn-outline">
               <Phone size={18} /> +91 97428 09502
