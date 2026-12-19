@@ -731,3 +731,20 @@ body,
     grid-template-columns: minmax(0, 1fr);
   }
 }
+.popup-box {
+  position: relative;
+}
+
+.modal-close {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  left: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  z-index: 20;
+}

@@ -451,13 +451,19 @@ function Home() {
             aria-modal="true"
             aria-labelledby="india-popup-title"
           >
-            <button
-              className="close-btn"
-              onClick={closePopup}
-              aria-label="Close"
-            >
-              <X size={22} />
-            </button>
+            {/* RED CLOSE X */}
+<button
+  type="button"
+  className="modal-close"
+  onClick={closePopup}
+  aria-label="Close form"
+>
+  <X
+    size={23}
+    strokeWidth={3}
+    color="#e32636"
+  />
+</button>
 
             <h2 id="india-popup-title">MBBS Colleges in India</h2>
             <p className="subtext">
@@ -502,12 +508,17 @@ function Home() {
             aria-labelledby="abroad-popup-title"
           >
             <button
-              className="close-btn"
-              onClick={closePopup}
-              aria-label="Close"
-            >
-              <X size={22} />
-            </button>
+  type="button"
+  className="modal-close"
+  onClick={closePopup}
+  aria-label="Close form"
+>
+  <X
+    size={23}
+    strokeWidth={3}
+    color="#e32636"
+  />
+</button>
 
             <h2 id="abroad-popup-title">Explore MBBS Abroad</h2>
             <p className="subtext">
