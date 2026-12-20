@@ -115,13 +115,13 @@ function Contact() {
 
               <div className="ma-contact-details">
 
-                <a href="tel:+919742809502" className="ma-contact-detail">
+                <a href="tel:+917019859498" className="ma-contact-detail">
                   <div className="ma-contact-detail-icon">
                     <FaPhoneAlt />
                   </div>
                   <div>
                     <small>CALL US</small>
-                    <strong>+91 97428 09502</strong>
+                    <strong>+91 7019859498</strong>
                   </div>
                 </a>
 
@@ -152,7 +152,7 @@ function Contact() {
             </div>
 
             <a
-              href="https://wa.me/919742809502"
+              href="https://wa.me/917019859498"
               target="_blank"
               rel="noopener noreferrer"
               className="ma-contact-whatsapp"

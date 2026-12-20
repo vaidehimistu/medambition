@@ -152,7 +152,7 @@ function MbbsRussia() {
               <ArrowRight size={19} />
             </Link>
 
-            <a href="tel:+919742809502" className="russia-btn-outline">
+            <a href="tel:+917019859498" className="russia-btn-outline">
               <Phone size={18} />
               Call Us
             </a>
@@ -409,7 +409,7 @@ function MbbsRussia() {
   </Link>
 
   <a
-    href="https://wa.me/919742809502"
+    href="https://wa.me/917019859498"
     target="_blank"
     rel="noopener noreferrer"
     className="russia-btn-whatsapp"

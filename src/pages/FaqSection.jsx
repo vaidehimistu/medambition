@@ -251,7 +251,7 @@ function FaqSection() {
   };
 
   const whatsappLink =
-    "https://wa.me/919742809502?text=Hello%20MedAmbition%2C%20I%20need%20guidance%20regarding%20medical%20admission.";
+    "https://wa.me/917019859498?text=Hello%20MedAmbition%2C%20I%20need%20guidance%20regarding%20medical%20admission.";
 
   return (
     <main className="ma-faq-page">

@@ -411,7 +411,7 @@ function Home() {
 
                   <a
                     className="quick-contact-whatsapp"
-                    href="https://wa.me/919742809502?text=Hello%20MedAmbition%2C%20I%20would%20like%20to%20know%20about%20MBBS%20admissions."
+                    href="https://wa.me/917019859498?text=Hello%20MedAmbition%2C%20I%20would%20like%20to%20know%20about%20MBBS%20admissions."
                     target="_blank"
                     rel="noopener noreferrer"
                   >
@@ -421,7 +421,7 @@ function Home() {
 
                   <a
                     className="quick-contact-phone"
-                    href="tel:+919742809502"
+                    href="tel:+917019859498"
                   >
                     <Phone size={18} />
                     +91 97428 09502
@@ -574,6 +574,19 @@ function Home() {
       </section>
     </>
   );
+  {/* BACK TO TOP BUTTON */}
+<button
+  className="back-to-top"
+  onClick={() =>
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth",
+    })
+  }
+  aria-label="Back to top"
+>
+  ↑
+</button>
 }
 
 export default Home;

@@ -67,7 +67,7 @@ const steps = [
 
 function MbbsIndia() {
   const whatsappLink =
-    "https://wa.me/919742809502?text=Hello%20MedAmbition%2C%20I%20would%20like%20personalised%20MBBS%20admission%20guidance%20in%20India.";
+    "https://wa.me/917019859498?text=Hello%20MedAmbition%2C%20I%20would%20like%20personalised%20MBBS%20admission%20guidance%20in%20India.";
 
   return (
     <div className="mic-page">
@@ -310,7 +310,7 @@ function MbbsIndia() {
               Request Counselling <ArrowRight size={19} />
             </Link>
 
-            <a href="tel:+919742809502" className="mic-btn mic-btn-outline">
+            <a href="tel:+917019859498" className="mic-btn mic-btn-outline">
               <Phone size={18} /> +91 97428 09502
             </a>
           </div>

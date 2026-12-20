@@ -307,7 +307,7 @@ const PrivacyPolicy = () => {
                 </a>
               </p>
               <p>
-                <strong>Phone:</strong> 9742809502
+                <strong>Phone:</strong> 7019859498
               </p>
               <p>
                 <strong>Address:</strong> Bengaluru, Karnataka, India
