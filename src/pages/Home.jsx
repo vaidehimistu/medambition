@@ -24,6 +24,7 @@ import medical from "../assets/medical.jpg";
 
 const FORMSPREE_ENDPOINT = "https://formspree.io/f/xnnljool";
 
+
 const indianColleges = [
   ["All India Institute of Medical Sciences", "New Delhi"],
   ["Christian Medical College", "Vellore"],
@@ -65,6 +66,7 @@ function Home() {
   const [submitting, setSubmitting] = useState(false);
   const [successMessage, setSuccessMessage] = useState("");
   const [errorMessage, setErrorMessage] = useState("");
+  const [showBackToTop, setShowBackToTop] = useState(false);
 
   const [form, setForm] = useState({
     name: "",
@@ -85,6 +87,19 @@ function Home() {
       return () => clearTimeout(timer);
     }
   }, [location]);
+  useEffect(() => {
+  const handleScroll = () => {
+    setShowBackToTop(window.scrollY > 300);
+  };
+
+  window.addEventListener("scroll", handleScroll);
+
+  handleScroll();
+
+  return () => {
+    window.removeEventListener("scroll", handleScroll);
+  };
+}, []);
 
   useEffect(() => {
     if (!activePopup) return;
@@ -572,21 +587,25 @@ function Home() {
       <section id="contact">
         <Contact />
       </section>
+
+      {/* BACK TO TOP BUTTON */}
+      {showBackToTop && (
+  <button
+    type="button"
+    className="back-to-top"
+    onClick={() =>
+      window.scrollTo({
+        top: 0,
+        behavior: "smooth",
+      })
+    }
+    aria-label="Back to top"
+  >
+    ↑
+  </button>
+)}
     </>
   );
-  {/* BACK TO TOP BUTTON */}
-<button
-  className="back-to-top"
-  onClick={() =>
-    window.scrollTo({
-      top: 0,
-      behavior: "smooth",
-    })
-  }
-  aria-label="Back to top"
->
-  ↑
-</button>
 }
 
 export default Home;
