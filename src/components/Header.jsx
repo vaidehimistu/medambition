@@ -283,7 +283,7 @@ Please contact me for admission guidance.
 
               <span>
                 <small>Call Us</small>
-                +91 97428 09502
+                +91 7019859498
               </span>
             </a>
 
